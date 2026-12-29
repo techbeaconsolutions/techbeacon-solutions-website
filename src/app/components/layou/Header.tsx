@@ -231,6 +231,9 @@ export default function Header() {
                 anchorEl={servicesAnchor}
                 open={Boolean(servicesAnchor)}
                 onClose={() => setServicesAnchor(null)}
+                // Don't lock page scroll: locking hides the scrollbar and
+                // makes the whole page (and fixed header) jump sideways.
+                disableScrollLock
                 slotProps={{
                   paper: {
                     sx: {

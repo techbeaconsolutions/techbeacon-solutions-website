@@ -104,6 +104,10 @@ const inputStyles = {
   },
   "& .MuiFormHelperText-root": {
     marginLeft: "2px",
+    color: "#8E9BB8",
+  },
+  "& .MuiFormHelperText-root.Mui-error": {
+    color: "#FF8A8A",
   },
 };
 
@@ -415,6 +419,7 @@ export default function ContactPage({
               <Paper
                 elevation={0}
                 sx={{
+                  color: "#F5F7FF",
                   mt: 3,
                   p: 2.5,
                   borderRadius: "16px",
@@ -455,6 +460,7 @@ export default function ContactPage({
               <Paper
                 elevation={0}
                 sx={{
+                  color: "#F5F7FF",
                   p: { xs: 2.5, sm: 4, md: 4.5 },
                   borderRadius: { xs: "20px", md: "24px" },
                   border: "1px solid rgba(255,255,255,0.11)",
@@ -466,6 +472,7 @@ export default function ContactPage({
                 <Typography
                   component="h2"
                   sx={{
+                    color: "#F5F7FF",
                     fontWeight: 750,
                     fontSize: { xs: "1.65rem", md: "2rem" },
                     letterSpacing: "-0.7px",
