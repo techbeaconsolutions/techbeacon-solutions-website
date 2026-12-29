@@ -231,8 +231,6 @@ export default function ContactPage({
       >
         <Container maxWidth="lg">
           <Box
-            className="rv-load"
-            style={{ "--rv-y": "24px", "--rv-d": "0.7s" } as React.CSSProperties}
             sx={{ maxWidth: 850, mx: "auto", textAlign: "center" }}
           >
             <Chip

@@ -71,7 +71,9 @@ export default function Page() {
           faqJsonLd(faqs),
         ]}
       />
-      <DigitalMarketingClient />
+      <main>
+        <DigitalMarketingClient />
+      </main>
     </>
   );
 }

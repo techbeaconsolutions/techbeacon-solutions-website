@@ -117,7 +117,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
             SECTION HEADER
         ========================= */}
         <Stack spacing={3} textAlign="center" mb={10}>
-          <div className="rv" style={{ "--rv-y": "30px", "--rv-d": "0.8s" } as React.CSSProperties}>
+          <div>
             <Typography
               component={asPage ? "h1" : "h2"}
               sx={{
@@ -142,7 +142,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
             </Typography>
           </div>
 
-          <div className="rv" style={{ "--rv-y": "20px", "--rv-d": "0.8s", "--rv-delay": "0.15s" } as React.CSSProperties}>
+          <div>
             <Typography
               sx={{
                 fontSize: { xs: "1rem", md: "1.2rem" },
@@ -172,7 +172,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
           ========================= */}
           <Grid item xs={12} md={6}>
             <Stack spacing={3}>
-              <div className="rv" style={{ "--rv-x": "-30px", "--rv-d": "0.7s" } as React.CSSProperties}>
+              <div>
                 <Typography
                   sx={{
                     fontSize: "0.8rem",
@@ -186,7 +186,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
                 </Typography>
               </div>
 
-              <div className="rv" style={{ "--rv-x": "-30px", "--rv-d": "0.7s", "--rv-delay": "0.1s" } as React.CSSProperties}>
+              <div>
                 <Typography
                   sx={{
                     fontSize: { xs: "2rem", md: "3rem" },
@@ -213,7 +213,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
                 </Typography>
               </div>
 
-              <div className="rv" style={{ "--rv-x": "-30px", "--rv-d": "0.7s", "--rv-delay": "0.2s" } as React.CSSProperties}>
+              <div>
                 <Typography
                   sx={{
                     color: "#94A3B8",
@@ -226,7 +226,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
                 </Typography>
               </div>
 
-              <div className="rv" style={{ "--rv-x": "-30px", "--rv-d": "0.7s", "--rv-delay": "0.3s" } as React.CSSProperties}>
+              <div>
                 <Typography
                   sx={{
                     color: "#94A3B8",

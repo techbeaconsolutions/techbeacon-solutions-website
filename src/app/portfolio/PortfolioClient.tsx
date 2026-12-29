@@ -142,7 +142,6 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
 
           <Typography
             component={asPage ? "h1" : "h2"}
-            className="rv"
             style={{ "--rv-y": "25px", "--rv-d": "0.7s", "--rv-delay": "0.1s" } as React.CSSProperties}
             sx={{
               fontSize: {
@@ -321,7 +320,7 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
                 {/* Title */}
                 <Typography
                   variant="h4"
-                  component="h3"
+                  component={asPage ? "h2" : "h3"}
                   sx={{
                     color: "#fff",
                     fontWeight: 800,

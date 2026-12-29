@@ -148,7 +148,7 @@ export default function SEOClient() {
         <Container maxWidth="lg">
           <Grid container spacing={6} alignItems="center">
             <Grid item xs={12} md={7}>
-              <div className="rv-load" style={{ "--rv-y": "24px", "--rv-d": "0.7s" } as React.CSSProperties}>
+              <div>
                 <Chip
                   icon={<TravelExploreRounded />}
                   label="SEO SERVICES IN PUNE"

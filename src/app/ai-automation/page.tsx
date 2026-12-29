@@ -52,7 +52,9 @@ export default function Page() {
           faqJsonLd(faqs),
         ]}
       />
-      <AIWhatsAppAutomationClient />
+      <main>
+        <AIWhatsAppAutomationClient />
+      </main>
     </>
   );
 }

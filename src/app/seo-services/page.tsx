@@ -58,7 +58,9 @@ export default function Page() {
           faqJsonLd(faqs),
         ]}
       />
-      <SEOClient />
+      <main>
+        <SEOClient />
+      </main>
     </>
   );
 }

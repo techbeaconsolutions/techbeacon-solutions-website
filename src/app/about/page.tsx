@@ -19,5 +19,9 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <AboutClient asPage />;
+  return (
+    <main>
+      <AboutClient asPage />
+    </main>
+  );
 }

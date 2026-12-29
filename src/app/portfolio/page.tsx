@@ -19,5 +19,9 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <PortfolioClient asPage />;
+  return (
+    <main>
+      <PortfolioClient asPage />
+    </main>
+  );
 }

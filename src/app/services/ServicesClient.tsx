@@ -190,7 +190,7 @@ export default function ServicesClient() {
             </Typography>
           </div>
 
-          <div className="rv" style={{ "--rv-y": "25px", "--rv-d": "0.7s", "--rv-delay": "0.1s" } as React.CSSProperties}>
+          <div>
             <Typography
               component="h1"
               sx={{

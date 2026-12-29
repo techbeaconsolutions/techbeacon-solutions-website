@@ -141,7 +141,7 @@ export default function DigitalMarketingClient() {
         <Container maxWidth="lg">
           <Grid container spacing={6} alignItems="center">
             <Grid item xs={12} md={7}>
-              <div className="rv-load" style={{ "--rv-y": "24px", "--rv-d": "0.7s" } as React.CSSProperties}>
+              <div>
                 <Chip
                   icon={<AutoGraphRounded />}
                   label="DIGITAL MARKETING AGENCY IN PUNE"
