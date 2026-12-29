@@ -78,9 +78,9 @@ export const metadata: Metadata = {
     siteName: "TechBeacon Solutions",
     images: [
       {
-        url: "/favicon.png",
-        width: 512,
-        height: 512,
+        url: "/social-preview.jpg",
+        width: 1200,
+        height: 630,
         alt: "TechBeacon Solutions",
       },
     ],
@@ -93,7 +93,7 @@ export const metadata: Metadata = {
     title: "TechBeacon Solutions",
     description:
       "Web Development | Digital Marketing | SEO | Software Development | AI Automation",
-    images: ["/favicon.png"],
+    images: ["/social-preview.jpg"],
   },
 };
 

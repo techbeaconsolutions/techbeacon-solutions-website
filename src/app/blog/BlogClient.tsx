@@ -313,6 +313,8 @@ export default function BlogClient() {
                 component="img"
                 src={blog.image}
                 alt={blog.title}
+                loading="lazy"
+                decoding="async"
                 sx={{
                   width: "100%",
                   height: 210,

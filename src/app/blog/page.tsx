@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     siteName: "TechBeacon Solutions",
     locale: "en_IN",
     type: "website",
-    images: [{ url: "/social-preview.png", alt: "TechBeacon Insights" }],
+    images: [{ url: "/social-preview.jpg", alt: "TechBeacon Insights" }],
   },
 };
 
