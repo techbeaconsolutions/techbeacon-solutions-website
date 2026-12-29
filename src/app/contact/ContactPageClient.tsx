@@ -3,6 +3,7 @@
 
 import { useState, type FormEvent } from "react";
 import emailjs from "@emailjs/browser";
+import { trackLead } from "../lib/tracking";
 import {
   Alert,
   Box,
@@ -172,6 +173,11 @@ export default function ContactPage() {
         },
         { publicKey },
       );
+
+      trackLead("generate_lead", {
+        lead_source: "contact_form",
+        service: formData.service || undefined,
+      });
 
       setStatus({
         type: "success",

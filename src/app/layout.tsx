@@ -10,6 +10,7 @@ import Header from "./components/layou/Header";
 import Footer from "./components/layou/Footer";
 import ScrollToTop from "./components/layou/ScrollToTop";
 import FloatingAuditCTA from "./components/layou/FloatingAuditCTA";
+import LeadTracker from "./components/layou/LeadTracker";
 import EmotionRegistry from "./lib/EmotionRegistry";
 
 const poppins = Poppins({
@@ -189,6 +190,7 @@ return (
         <Footer />
         <ScrollToTop />
         <FloatingAuditCTA />
+        <LeadTracker />
       </EmotionRegistry>
 
       <GoogleAnalytics gaId="G-TZV72D7D5X" />
