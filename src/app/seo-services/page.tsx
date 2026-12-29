@@ -13,7 +13,7 @@ import { faqs } from "./faqs";
 export const metadata: Metadata = {
   title: "SEO Company in Pune | SEO Services | TechBeacon Solutions",
   description:
-    "Looking for an SEO company in Pune? TechBeacon Solutions helps businesses improve Google visibility, local search presence, website performance and generate qualified enquiries.",
+    "SEO company in Pune helping businesses improve Google visibility, local search presence and website performance to generate qualified enquiries.",
   keywords: [
     "SEO company in Pune",
     "SEO services in Pune",

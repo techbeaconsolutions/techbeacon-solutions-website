@@ -1,3 +1,12 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy | TechBeacon Solutions",
+  description:
+    "How TechBeacon Solutions collects, uses and protects your information when you use our website or contact us.",
+  alternates: { canonical: "/privacy-policy" },
+};
+
 export default function PrivacyPolicy() {
   return (
     <main

@@ -455,7 +455,15 @@ export default function Footer() {
             }}
           >
             © {new Date().getFullYear()} TechBeacon Solutions. All rights
-            reserved.
+            reserved.{" · "}
+            <MuiLink
+              component={Link}
+              href="/privacy-policy"
+              underline="hover"
+              sx={{ color: "inherit", display: "inline-block", py: 0.8 }}
+            >
+              Privacy Policy
+            </MuiLink>
           </Typography>
 
           <Box

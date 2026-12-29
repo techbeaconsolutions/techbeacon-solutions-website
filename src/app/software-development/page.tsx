@@ -12,7 +12,7 @@ import { faqs } from "./faqs";
 export const metadata: Metadata = {
   title: "Custom Software Development Company in Pune | TechBeacon",
   description:
-    "TechBeacon Solutions is a custom software development company in Pune, building business applications, web platforms, dashboards, and API integrations around your requirements.",
+    "Custom software development company in Pune building business applications, web platforms, dashboards and API integrations to your requirements.",
   alternates: {
     canonical: "https://techbeaconsolutions.com/software-development",
   },

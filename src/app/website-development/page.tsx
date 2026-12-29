@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "Website Development Company in Pune | TechBeacon Solutions",
 
   description:
-    "Looking for a website development company in Pune? TechBeacon Solutions builds responsive business websites, landing pages, e-commerce stores and custom web applications.",
+    "Website development company in Pune. TechBeacon Solutions builds responsive business websites, landing pages, e-commerce stores and web apps.",
 
   alternates: {
     canonical:

@@ -19,7 +19,11 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${blog.title} | TechBeacon Solutions`,
+    title: [
+      `${blog.title} | TechBeacon Solutions`,
+      `${blog.title} | TechBeacon`,
+      blog.title,
+    ].find((t) => t.length <= 60) ?? blog.title,
     description: blog.description,
     alternates: {
       canonical: `/blog/${blog.slug}`,

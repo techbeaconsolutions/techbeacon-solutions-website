@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: "Digital Marketing Agency in Pune | TechBeacon Solutions",
 
   description:
-    "Grow your business with digital marketing services in Pune. TechBeacon Solutions offers SEO, social media marketing, Google Ads, lead generation and performance marketing.",
+    "Digital marketing agency in Pune offering SEO, social media marketing, Google Ads, lead generation and performance marketing for local businesses.",
 
   keywords: [
     "Digital Marketing Agency in Pune",

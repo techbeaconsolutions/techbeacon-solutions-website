@@ -473,7 +473,7 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
           </Typography>
 
           <Button
-            href="#contact"
+            href={asPage ? "/contact" : "#contact"}
             variant="contained"
             endIcon={<ArrowForwardIcon />}
             sx={{

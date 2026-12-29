@@ -11,9 +11,9 @@ import {
 import { faqs } from "./faqs";
 
 export const metadata: Metadata = {
-  title: "AI & WhatsApp Automation Services in Pune | TechBeacon Solutions",
+  title: "AI & WhatsApp Automation in Pune | TechBeacon Solutions",
   description:
-    "AI and WhatsApp automation services in Pune. TechBeacon Solutions helps businesses automate customer conversations, qualify leads, manage enquiries and streamline workflows.",
+    "AI and WhatsApp automation services in Pune to automate customer conversations, qualify leads and manage enquiries. Talk to TechBeacon Solutions.",
   keywords: [
     "AI automation services",
     "WhatsApp Business automation",

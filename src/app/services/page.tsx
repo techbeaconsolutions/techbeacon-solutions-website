@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ServicesClient from "./ServicesClient";
 
 export const metadata: Metadata = {
-  title: "Digital Services in Pune | Web, Software, SEO & AI | TechBeacon",
+  title: "Web, Software, SEO & AI Services in Pune | TechBeacon",
   description:
-    "Website development, custom software, SEO, digital marketing and AI & WhatsApp automation for businesses in Pune. Explore TechBeacon Solutions' services.",
+    "Website development, custom software, SEO, digital marketing and AI & WhatsApp automation for businesses in Pune, from TechBeacon Solutions.",
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Digital Services in Pune | TechBeacon Solutions",

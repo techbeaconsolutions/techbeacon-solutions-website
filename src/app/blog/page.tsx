@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import BlogClient from "./BlogClient";
 
 export const metadata: Metadata = {
-  title: "Blog | Web, SEO & Automation Insights | TechBeacon Solutions",
+  title: "Blog: Web, SEO & Automation Tips | TechBeacon Solutions",
   description:
     "Practical guides on website development, SEO, digital marketing and AI automation for small businesses in Pune, from TechBeacon Solutions.",
   alternates: { canonical: "/blog" },
