@@ -115,7 +115,7 @@ const HeroSection = () => {
           </div>
 
           {/* MAIN SEO HEADLINE */}
-          <div className="rv-load" style={{ "--rv-y": "30px", "--rv-d": "0.8s", "--rv-delay": "0.15s" } as React.CSSProperties}>
+          <div>
             <Typography
               component="h1"
               sx={{
