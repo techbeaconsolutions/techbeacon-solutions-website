@@ -5,8 +5,8 @@ import { Box, Button, Container, Typography, Stack } from "@mui/material";
 import Link from "next/link";
 
 import Hero from "./Hero";
-import AboutSection from "../../about/page";
-import PortfolioSection from "../../portfolio/page";
+import AboutSection from "../../about/AboutClient";
+import PortfolioSection from "../../portfolio/PortfolioClient";
 import WhyChooseUs from "./WhyChooseUs";
 import Contact from "../../contact/ContactPageClient";
 
