@@ -2,6 +2,8 @@
 "use client";
 
 import ServiceFaq from "../components/services/ServiceFaq";
+import ServiceRelated from "../components/services/ServiceRelated";
+import { faqs } from "./faqs";
 import ServiceFinalCta from "../components/services/ServiceFinalCta";
 
 import Link from "next/link";
@@ -126,33 +128,6 @@ const process = [
     title: "Launch",
     description:
       "We deploy the approved solution and provide handover and support as agreed.",
-  },
-];
-
-const faqs = [
-  {
-    q: "What type of custom software does TechBeacon Solutions develop in Pune?",
-    a: "TechBeacon Solutions works on custom business software, web applications, dashboards, reporting tools, API integrations, and improvements to existing systems. The right solution depends on your business requirements and project scope.",
-  },
-  {
-    q: "How much does custom software development cost in Pune?",
-    a: "The cost depends on features, complexity, integrations, design, and project scope. Share your requirements with TechBeacon Solutions to discuss an appropriate estimate and proposal.",
-  },
-  {
-    q: "Can you build software around our existing business process?",
-    a: "Yes. We start by understanding your current workflow and identifying which requirements the software needs to support.",
-  },
-  {
-    q: "Can you integrate custom software with our existing systems?",
-    a: "Integration may be possible when the existing system provides a suitable API or another supported integration method. We assess this during planning.",
-  },
-  {
-    q: "Can the software work on mobile devices?",
-    a: "We can plan responsive interfaces for desktop, tablet, and mobile based on the application's users and workflows.",
-  },
-  {
-    q: "Do you provide software maintenance and support after launch?",
-    a: "Post-launch support and maintenance can be included in the proposal with clearly defined responsibilities and scope.",
   },
 ];
 
@@ -918,12 +893,15 @@ export default function SoftwareDevelopmentPage() {
         </Container>
       </Box>
 
+      {/* RELATED SERVICES - INTERNAL LINKS */}
+      <ServiceRelated current="/software-development" />
+
       {/* FAQ */}
       <ServiceFaq
         eyebrow="FAQ"
         title="Custom software development in Pune: FAQs."
         description="Answers to common questions about custom software development, project costs, integrations, timelines, and support for businesses in Pune."
-        items={faqs.map(({ q, a }) => ({ question: q, answer: a }))}
+        items={faqs}
       />
 
       {/* CONTACT CTA */}

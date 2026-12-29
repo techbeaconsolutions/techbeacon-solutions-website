@@ -2,6 +2,8 @@
 "use client";
 
 import ServiceFaq from "../components/services/ServiceFaq";
+import ServiceRelated from "../components/services/ServiceRelated";
+import { faqs } from "./faqs";
 import ServiceFinalCta from "../components/services/ServiceFinalCta";
 
 import React from "react";
@@ -112,109 +114,6 @@ const process = [
   ],
 ];
 
-const faqs = [
-  {
-    q: "Which website development company should I choose in Pune?",
-    a: "Choose a website development partner that understands your business goals, customers, design preferences and technical requirements. TechBeacon Solutions works on business websites, landing pages, e-commerce websites and custom web applications for businesses looking to strengthen their online presence.",
-  },
-  {
-    q: "How much does website development cost in Pune?",
-    a: "Website development pricing depends on the number of pages, design requirements, features, integrations and overall project complexity. Contact TechBeacon Solutions with your requirements to discuss a suitable project scope and quotation.",
-  },
-  {
-    q: "How long does it take to develop a business website?",
-    a: "The development timeline depends on the number of pages, functionality, content readiness and project complexity. We discuss the expected timeline and milestones before development begins.",
-  },
-  {
-    q: "Will my website work on mobile phones?",
-    a: "Yes. We build responsive website layouts designed to work across mobile phones, tablets and desktop screens. We also review the user experience across different screen sizes.",
-  },
-  {
-    q: "Can you redesign my existing business website?",
-    a: "Yes. We can help improve your existing website's appearance, navigation, content structure, mobile usability and user experience based on your business requirements.",
-  },
-  {
-    q: "Will my website be SEO-friendly?",
-    a: "We can implement SEO-friendly foundations such as semantic HTML headings, page metadata, responsive layouts, internal links and crawlable website structures. Search rankings depend on many factors and cannot be guaranteed.",
-  },
-  {
-    q: "Do you develop e-commerce websites?",
-    a: "Yes. We can develop online stores based on your product catalogue, shopping requirements, payment integrations and business workflow. The exact features are finalized according to your project scope.",
-  },
-  {
-    q: "Do you provide website hosting and maintenance?",
-    a: "Hosting, domain configuration, deployment and ongoing maintenance can be discussed as part of your project. The services included will be clearly defined in the agreed scope.",
-  },
-  {
-    q: "Do you build websites for small businesses and startups?",
-    a: "Yes. We work with businesses and startups that need a professional online presence. Website scope and features can be planned according to your business objectives and budget.",
-  },
-  {
-    q: "How can I get a website development quotation?",
-    a: "Visit our contact page or message us on WhatsApp. Share your business type, website requirements, preferred features and any reference websites. Our team can discuss your project and the next steps.",
-  },
-];
-
-// FAQ structured data uses the same questions and answers
-// displayed in the page.
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map(({ q, a }) => ({
-    "@type": "Question",
-    name: q,
-    acceptedAnswer: {
-      "@type": "Answer",
-      text: a,
-    },
-  })),
-};
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    {
-      "@type": "ListItem",
-      position: 1,
-      name: "Home",
-      item: "https://techbeaconsolutions.com/",
-    },
-    {
-      "@type": "ListItem",
-      position: 2,
-      name: "Website Development",
-      item: "https://techbeaconsolutions.com/website-development",
-    },
-  ],
-};
-
-const serviceSchema = {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  name: "Website Development Services in Pune",
-  serviceType: "Website Design and Development",
-  description:
-    "Responsive business websites, landing pages, e-commerce websites and custom web applications for businesses in Pune.",
-  url: "https://techbeaconsolutions.com/website-development",
-  areaServed: {
-    "@type": "City",
-    name: "Pune",
-    containedInPlace: {
-      "@type": "State",
-      name: "Maharashtra",
-    },
-  },
-  provider: {
-    "@type": "Organization",
-    name: "TechBeacon Solutions",
-    url: "https://techbeaconsolutions.com",
-  },
-};
-
-const serializeJsonLd = (schema: object) =>
-  JSON.stringify(schema).replace(/</g, "\\u003c");
-
 function Eyebrow({ children }: { children: React.ReactNode }) {
   return (
     <Chip
@@ -285,27 +184,6 @@ export default function WebsiteDevelopmentClient() {
         "& *": { boxSizing: "border-box" },
       }}
     >
-      {/* STRUCTURED DATA */}
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: serializeJsonLd(faqSchema) }}
-      />
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: serializeJsonLd(breadcrumbSchema),
-        }}
-      />
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: serializeJsonLd(serviceSchema),
-        }}
-      />
-
       {/* HERO */}
 
       <Box
@@ -1140,99 +1018,14 @@ export default function WebsiteDevelopmentClient() {
       </Box>
 
       {/* RELATED SERVICES - INTERNAL LINKS */}
-
-      <Box
-        component="section"
-        sx={{
-          ...sectionSx,
-          bgcolor: "rgba(9,19,34,.56)",
-          borderTop: "1px solid rgba(123,148,196,.09)",
-        }}
-      >
-        <Container maxWidth="lg">
-          <SectionTitle
-            eyebrow="MORE DIGITAL SOLUTIONS"
-            title="Explore Our Other Services"
-            description="Discover more ways TechBeacon Solutions can support your business with digital technology and online growth."
-          />
-
-          <Grid container spacing={2.5}>
-            {[
-              {
-                title: "SEO Services",
-                description:
-                  "Improve your website's search visibility through technical SEO, on-page optimization and local search strategies.",
-                href: "/seo-services",
-              },
-              {
-                title: "Software Development",
-                description:
-                  "Explore custom software, business applications and digital solutions built around your operational needs.",
-                href: "/software-development",
-              },
-              {
-                title: "Digital Marketing",
-                description:
-                  "Reach potential customers through digital campaigns, online marketing and strategic promotion.",
-                href: "/digital-marketing",
-              },
-            ].map((service) => (
-              <Grid item xs={12} md={4} key={service.href}>
-                <Box
-                  sx={{
-                    p: 3,
-                    height: "100%",
-                    borderRadius: "17px",
-                    border: "1px solid rgba(103,134,195,.23)",
-                    bgcolor: "rgba(10,21,38,.82)",
-                    transition: "all .25s ease",
-                    "&:hover": {
-                      transform: "translateY(-5px)",
-                      borderColor: "rgba(151,125,255,.7)",
-                    },
-                  }}
-                >
-                  <Typography sx={{ fontSize: 20, fontWeight: 750 }}>
-                    {service.title}
-                  </Typography>
-
-                  <Typography
-                    sx={{
-                      mt: 1.5,
-                      color: "#9EADC4",
-                      lineHeight: 1.8,
-                      fontSize: 14,
-                    }}
-                  >
-                    {service.description}
-                  </Typography>
-
-                  <Button
-                    component={Link}
-                    href={service.href}
-                    endIcon={<ArrowForwardRoundedIcon />}
-                    sx={{
-                      mt: 2,
-                      color: "#B7A8FF",
-                      textTransform: "none",
-                      fontWeight: 700,
-                    }}
-                  >
-                    Explore Service
-                  </Button>
-                </Box>
-              </Grid>
-            ))}
-          </Grid>
-        </Container>
-      </Box>
+      <ServiceRelated current="/website-development" />
 
       {/* FAQ */}
       <ServiceFaq
         eyebrow="WEBSITE DEVELOPMENT FAQ"
         title="Questions before you get started?"
         description="Answers to common questions about website development, pricing, timelines and working with TechBeacon Solutions in Pune."
-        items={faqs.map(({ q, a }) => ({ question: q, answer: a }))}
+        items={faqs}
       />
 
       {/* CONTACT CTA */}

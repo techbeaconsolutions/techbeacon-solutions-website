@@ -2,6 +2,8 @@
 "use client";
 
 import ServiceFaq from "../components/services/ServiceFaq";
+import ServiceRelated from "../components/services/ServiceRelated";
+import { faqs } from "./faqs";
 import ServiceFinalCta from "../components/services/ServiceFinalCta";
 
 import React from "react";
@@ -120,70 +122,6 @@ const process = [
     title: "Measure & Refine",
     description:
       "Monitor organic performance, relevant traffic and enquiries. Use the findings to improve your SEO strategy.",
-  },
-];
-
-const faqs = [
-  {
-    question: "Which SEO company should I choose in Pune?",
-    answer:
-      "Choose an SEO partner that understands your business, target audience, competition and website requirements. TechBeacon Solutions focuses on technical SEO, on-page optimization, local search visibility, keyword research and lead-focused website improvements.",
-  },
-  {
-    question: "How much do SEO services cost in Pune?",
-    answer:
-      "SEO pricing depends on your website size, competition, target keywords and the scope of work. Contact TechBeacon Solutions to discuss your requirements and receive a suitable proposal based on your business goals.",
-  },
-  {
-    question: "How long does SEO take to show results?",
-    answer:
-      "SEO takes time. Meaningful improvements can take several months depending on competition, website condition, content quality and implementation. Rankings and enquiries cannot be guaranteed.",
-  },
-  {
-    question: "Do you provide local SEO services in Pune?",
-    answer:
-      "Yes. Local SEO can include Google Business Profile optimization, location-relevant website content, local keyword research and improvements to your local search presence. These activities help potential customers discover relevant local businesses.",
-  },
-  {
-    question: "Can SEO help my business generate more leads?",
-    answer:
-      "SEO can attract people searching for your products or services. Optimized landing pages, clear calls to action, useful content and a smooth enquiry process can help convert relevant website visitors into potential customers.",
-  },
-  {
-    question: "Do you provide SEO for small businesses and startups?",
-    answer:
-      "Yes. SEO strategies can be planned according to your business stage, target customers, competition and budget. We can discuss practical priorities for small businesses, startups and growing companies.",
-  },
-  {
-    question: "What SEO services does TechBeacon Solutions provide?",
-    answer:
-      "Our SEO services include technical SEO, on-page SEO, keyword research, local SEO, content optimization and SEO performance reporting. The recommended activities depend on your website and business requirements.",
-  },
-  {
-    question: "How can I get started with TechBeacon Solutions?",
-    answer:
-      "Visit our contact page and share your website URL, business requirements and goals. Our team can discuss your SEO requirements and possible next steps.",
-  },
-];
-
-const relatedServices = [
-  {
-    title: "Website Development",
-    description:
-      "Build a professional, responsive website designed around your business and customers.",
-    href: "/website-development",
-  },
-  {
-    title: "Software Development",
-    description:
-      "Explore custom software solutions designed to support your business operations.",
-    href: "/software-development",
-  },
-  {
-    title: "Digital Marketing",
-    description:
-      "Reach potential customers through digital marketing and online campaigns.",
-    href: "/digital-marketing",
   },
 ];
 
@@ -987,113 +925,7 @@ export default function SEOClient() {
       </Box>
 
       {/* INTERNAL LINKS - RELATED SERVICES */}
-      <Box
-        component="section"
-        sx={{
-          ...sectionSx,
-          background:
-            "linear-gradient(180deg, rgba(32,39,70,.25), rgba(8,11,20,0))",
-        }}
-      >
-        <Container maxWidth="lg">
-          <Stack spacing={2} sx={{ mb: 5 }}>
-            <Typography
-              sx={{
-                color: "#A99BFF",
-                fontWeight: 750,
-                fontSize: 13,
-                letterSpacing: ".16em",
-              }}
-            >
-              MORE WAYS WE CAN HELP
-            </Typography>
-
-            <Typography component="h2" sx={headingSx}>
-              Explore More Digital Solutions
-            </Typography>
-
-            <Typography
-              sx={{
-                maxWidth: 700,
-                color: "#A7B0C5",
-                lineHeight: 1.9,
-              }}
-            >
-              Discover other ways TechBeacon Solutions can help your
-              business build and grow its digital presence.
-            </Typography>
-          </Stack>
-
-          <Grid container spacing={2.5}>
-            {relatedServices.map((service, index) => (
-              <Grid item xs={12} md={4} key={service.href}>
-                <Box
-                  sx={{
-                    height: "100%",
-                    p: 3,
-                    borderRadius: 4,
-                    border: "1px solid rgba(155,169,255,.13)",
-                    bgcolor: "#0D1220",
-                    transition: "all .3s ease",
-                    "&:hover": {
-                      transform: "translateY(-5px)",
-                      borderColor: "rgba(145,124,255,.55)",
-                      bgcolor: "#11182A",
-                    },
-                  }}
-                >
-                  <Typography
-                    sx={{
-                      color: "#9985FF",
-                      fontSize: 13,
-                      fontWeight: 750,
-                    }}
-                  >
-                    0{index + 1}
-                  </Typography>
-
-                  <Typography
-                    component="h3"
-                    sx={{ mt: 2, fontSize: 20, fontWeight: 750 }}
-                  >
-                    {service.title}
-                  </Typography>
-
-                  <Typography
-                    sx={{
-                      mt: 1.5,
-                      color: "#A7B0C5",
-                      lineHeight: 1.8,
-                      fontSize: 14,
-                    }}
-                  >
-                    {service.description}
-                  </Typography>
-
-                  <Button
-                    component={Link}
-                    href={service.href}
-                    endIcon={<ArrowForwardRounded />}
-                    sx={{
-                      mt: 2,
-                      px: 0,
-                      color: "#B9A9FF",
-                      textTransform: "none",
-                      fontWeight: 700,
-                      "&:hover": {
-                        bgcolor: "transparent",
-                        color: "#D4C9FF",
-                      },
-                    }}
-                  >
-                    Explore Service
-                  </Button>
-                </Box>
-              </Grid>
-            ))}
-          </Grid>
-        </Container>
-      </Box>
+      <ServiceRelated current="/seo-services" />
 
       {/* FAQ */}
       <ServiceFaq

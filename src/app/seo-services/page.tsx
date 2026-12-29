@@ -1,6 +1,14 @@
 
 import type { Metadata } from "next";
 import SEOClient from "./SEOClient";
+import JsonLd from "../components/common/JsonLd";
+import { getService } from "../components/services/serviceData";
+import {
+  faqJsonLd,
+  serviceBreadcrumbJsonLd,
+  serviceJsonLd,
+} from "../lib/schema";
+import { faqs } from "./faqs";
 
 export const metadata: Metadata = {
   title: "SEO Company in Pune | SEO Services | TechBeacon Solutions",
@@ -38,37 +46,17 @@ export const metadata: Metadata = {
   },
 };
 
-const serviceSchema = {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  name: "SEO Services in Pune",
-  serviceType: "Search Engine Optimization",
-  description:
-    "Technical SEO, on-page SEO, local SEO, keyword research and content optimization for businesses in Pune.",
-  url: "https://techbeaconsolutions.com/seo-services",
-  areaServed: {
-    "@type": "City",
-    name: "Pune",
-    containedInPlace: {
-      "@type": "State",
-      name: "Maharashtra",
-    },
-  },
-  provider: {
-    "@type": "Organization",
-    name: "TechBeacon Solutions",
-    url: "https://techbeaconsolutions.com",
-  },
-};
+const service = getService("/seo-services");
 
-export default function SEOPage() {
+export default function Page() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(serviceSchema).replace(/</g, "\\u003c"),
-        }}
+      <JsonLd
+        data={[
+          serviceJsonLd(service.schema),
+          serviceBreadcrumbJsonLd(service.title, service.href),
+          faqJsonLd(faqs),
+        ]}
       />
       <SEOClient />
     </>

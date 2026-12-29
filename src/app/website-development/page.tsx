@@ -1,6 +1,14 @@
 
 import type { Metadata } from "next";
 import WebsiteDevelopmentClient from "./WebsiteDevelopmentClient";
+import JsonLd from "../components/common/JsonLd";
+import { getService } from "../components/services/serviceData";
+import {
+  faqJsonLd,
+  serviceBreadcrumbJsonLd,
+  serviceJsonLd,
+} from "../lib/schema";
+import { faqs } from "./faqs";
 
 export const metadata: Metadata = {
   title:
@@ -37,6 +45,19 @@ export const metadata: Metadata = {
   },
 };
 
-export default function WebsiteDevelopmentPage() {
-  return <WebsiteDevelopmentClient />;
+const service = getService("/website-development");
+
+export default function Page() {
+  return (
+    <>
+      <JsonLd
+        data={[
+          serviceJsonLd(service.schema),
+          serviceBreadcrumbJsonLd(service.title, service.href),
+          faqJsonLd(faqs),
+        ]}
+      />
+      <WebsiteDevelopmentClient />
+    </>
+  );
 }

@@ -59,7 +59,7 @@ export default function ServicesClient() {
         "AI chatbots and WhatsApp Business automation that help manage enquiries, qualify leads, and streamline repetitive customer communication.",
       icon: <AutoAwesomeIcon />,
       tag: "AI Solutions",
-      href: "/ai-whatsapp-automation",
+      href: "/ai-automation",
     },
   ];
 

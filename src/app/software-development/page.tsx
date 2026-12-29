@@ -1,5 +1,13 @@
 import type { Metadata } from "next";
 import SoftwareDevelopmentClient from "./SoftwareDevelopmentClient";
+import JsonLd from "../components/common/JsonLd";
+import { getService } from "../components/services/serviceData";
+import {
+  faqJsonLd,
+  serviceBreadcrumbJsonLd,
+  serviceJsonLd,
+} from "../lib/schema";
+import { faqs } from "./faqs";
 
 export const metadata: Metadata = {
   title: "Custom Software Development Company in Pune | TechBeacon",
@@ -25,6 +33,19 @@ export const metadata: Metadata = {
   },
 };
 
-export default function SoftwareDevelopmentPage() {
-  return <SoftwareDevelopmentClient />;
+const service = getService("/software-development");
+
+export default function Page() {
+  return (
+    <>
+      <JsonLd
+        data={[
+          serviceJsonLd(service.schema),
+          serviceBreadcrumbJsonLd(service.title, service.href),
+          faqJsonLd(faqs),
+        ]}
+      />
+      <SoftwareDevelopmentClient />
+    </>
+  );
 }
