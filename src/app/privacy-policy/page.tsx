@@ -29,90 +29,165 @@ export default function PrivacyPolicy() {
 
       <p>
         <strong>Effective Date:</strong> 1 September 2026
+        <br />
+        <strong>Last updated:</strong> 29 December 2026
       </p>
 
       <p>
-        TechBeacon Solutions respects your privacy and is committed to
-        protecting the information you provide when you contact us through
-        our advertisements, enquiry forms, website, Facebook, Instagram,
-        WhatsApp, or other communication channels.
+        TechBeacon Solutions (&ldquo;TechBeacon&rdquo;, &ldquo;we&rdquo;,
+        &ldquo;us&rdquo;) is a web development, software, SEO, digital
+        marketing and AI automation business based in Pune, Maharashtra,
+        India. This policy explains what personal information we collect when
+        you use techbeaconsolutions.com or contact us through our
+        advertisements, enquiry forms, WhatsApp, phone, email, Facebook,
+        Instagram or LinkedIn, how we use it, and the choices you have.
       </p>
 
       <h2>Information We Collect</h2>
 
-      <p>When you submit an enquiry, we may collect:</p>
+      <h3>Information you give us</h3>
+
+      <p>
+        When you submit our contact form, message us or call us, we may
+        collect:
+      </p>
 
       <ul>
-        <li>Full name</li>
-        <li>Phone number</li>
-        <li>Email address, if provided</li>
-        <li>Information related to your enquiry</li>
-        <li>Any additional information you voluntarily provide</li>
+        <li>Your name</li>
+        <li>Email address and phone number</li>
+        <li>The service you are interested in and your estimated budget</li>
+        <li>
+          The details of your enquiry and anything else you choose to share
+        </li>
       </ul>
+
+      <h3>Information collected automatically</h3>
+
+      <p>
+        When you visit our website, our analytics tool (Google Analytics 4)
+        may collect usage information such as the pages you view, the links
+        you click, your device and browser type, your approximate location,
+        and the website you came from. It uses cookies or similar
+        identifiers. We also record when you click our WhatsApp, phone or
+        email links or submit the contact form, so we can understand which
+        parts of the site are useful.
+      </p>
 
       <h2>How We Use Your Information</h2>
 
-      <p>We use the information you provide to:</p>
+      <ul>
+        <li>To respond to your enquiry and send you a quotation or proposal</li>
+        <li>To provide, manage and support the services you request</li>
+        <li>
+          To follow up about your enquiry, and to contact you about related
+          services where you have asked us to
+        </li>
+        <li>To understand how the website is used and to improve it</li>
+        <li>
+          To keep business records and to meet legal or tax requirements
+        </li>
+      </ul>
+
+      <p>We do not sell your personal information.</p>
+
+      <h2>Cookies and Analytics</h2>
+
+      <p>
+        We use Google Analytics 4 to measure website traffic. You can limit
+        or block cookies in your browser settings, or use Google&rsquo;s
+        opt-out tools, and the website will still work. Our social media
+        buttons and any links to Facebook, Instagram, LinkedIn or WhatsApp
+        take you to services run by other companies, which have their own
+        privacy policies.
+      </p>
+
+      <h2>Who We Share Information With</h2>
+
+      <p>We share information only where it is needed, with:</p>
 
       <ul>
-        <li>Respond to your enquiry</li>
         <li>
-          Contact you regarding the commercial office available for rent
+          Service providers that help us run the website and handle
+          enquiries, such as our email delivery service (EmailJS), website
+          hosting provider, Google (analytics) and WhatsApp (messaging)
         </li>
-        <li>Provide property details and arrange a site visit</li>
-        <li>Answer questions about the property</li>
-        <li>Follow up regarding your enquiry</li>
+        <li>
+          Professional advisers or authorities, where the law requires it
+        </li>
       </ul>
 
       <p>
-        Your information will not be sold or rented to third parties.
+        Some of these providers may process information on servers outside
+        India. We expect them to protect it appropriately.
       </p>
 
-      <h2>Sharing of Information</h2>
+      <h2>Property Enquiries</h2>
 
       <p>
-        This advertisement is being run by TechBeacon Solutions on behalf of
-        the property owner. Your enquiry information may therefore be shared
-        with the person responsible for handling the property enquiry so that
-        they can contact you regarding the office.
-      </p>
-
-      <p>
-        We only share information when it is necessary to respond to your
-        enquiry or provide the requested service.
+        From time to time TechBeacon Solutions runs advertisements for a
+        commercial office available for rent, on behalf of the property owner.
+        If you enquire about that property, we use your details to contact you,
+        provide property details and arrange a site visit. Because the
+        advertisement is run on the owner&rsquo;s behalf, your enquiry
+        information may be shared with the person responsible for handling the
+        property enquiry so that they can contact you about the office. We
+        share it only for that purpose.
       </p>
 
       <h2>Data Security</h2>
 
       <p>
-        We take reasonable measures to protect the information submitted
-        through our enquiry forms. However, no method of electronic
+        We take reasonable measures to protect the information you submit
+        through our forms and channels. However, no method of electronic
         transmission or storage can be guaranteed to be completely secure.
       </p>
 
-      <h2>Data Retention</h2>
+      <h2>How Long We Keep Information</h2>
 
       <p>
-        We retain enquiry information only for as long as reasonably necessary
-        to respond to enquiries, manage follow-ups, maintain business records,
-        or comply with applicable legal requirements.
+        We keep enquiry information only for as long as reasonably necessary
+        to respond to you, manage follow-ups, maintain business records or
+        comply with legal requirements, and then delete or anonymise it.
       </p>
 
       <h2>Your Rights</h2>
 
-      <p>You may contact us if you want to:</p>
+      <p>You may contact us at any time to:</p>
 
       <ul>
-        <li>Ask what personal information we have about you</li>
-        <li>Request correction of inaccurate information</li>
-        <li>Request deletion of your information, where applicable</li>
-        <li>Ask us to stop contacting you regarding the enquiry</li>
+        <li>Ask what personal information we hold about you</li>
+        <li>Ask us to correct information that is wrong</li>
+        <li>Ask us to delete your information, where applicable</li>
+        <li>Withdraw your consent or ask us to stop contacting you</li>
       </ul>
+
+      <p>
+        We handle personal information in line with applicable Indian law. If
+        you have a complaint, contact us first using the details below and we
+        will respond as soon as we reasonably can.
+      </p>
+
+      <h2>Children</h2>
+
+      <p>
+        Our website and services are for businesses and are not directed at
+        children. We do not knowingly collect personal information from anyone
+        under 18.
+      </p>
+
+      <h2>Changes to This Policy</h2>
+
+      <p>
+        We may update this policy from time to time. The &ldquo;Last
+        updated&rdquo; date above shows when it last changed.
+      </p>
 
       <h2>Contact Us</h2>
 
       <p>
         <strong>TechBeacon Solutions</strong>
+        <br />
+        Pune, Maharashtra, India
         <br />
         Email: techbeacon.solutions@gmail.com
         <br />
@@ -120,9 +195,8 @@ export default function PrivacyPolicy() {
       </p>
 
       <p>
-        By submitting an enquiry form, you acknowledge that you have read and
-        understood this Privacy Policy and consent to the use of your
-        information as described above.
+        By using our website or submitting an enquiry, you acknowledge that
+        you have read and understood this Privacy Policy.
       </p>
     </main>
     </div>
