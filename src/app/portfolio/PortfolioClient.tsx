@@ -411,6 +411,10 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
                         background: "transparent",
                         color: "#c4b5fd",
                       },
+                      // links not published yet: keep the label readable
+                      "&.Mui-disabled": {
+                        color: "rgba(255,255,255,0.4)",
+                      },
                     }}
                   >
                     View Project

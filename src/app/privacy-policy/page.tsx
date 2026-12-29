@@ -9,13 +9,20 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicy() {
   return (
+    <div
+      style={{
+        background: "#080B16",
+        color: "#E5E9F5",
+        minHeight: "100vh",
+      }}
+    >
     <main
       style={{
         maxWidth: "900px",
         margin: "0 auto",
-        padding: "80px 24px",
+        // top padding clears the fixed site header
+        padding: "120px 24px 80px",
         lineHeight: 1.7,
-        color: "#222",
       }}
     >
       <h1>Privacy Policy</h1>
@@ -118,5 +125,6 @@ export default function PrivacyPolicy() {
         information as described above.
       </p>
     </main>
+    </div>
   );
 }
