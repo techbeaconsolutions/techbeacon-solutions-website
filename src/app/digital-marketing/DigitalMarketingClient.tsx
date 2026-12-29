@@ -700,7 +700,7 @@ export default function DigitalMarketingClient() {
             </Grid>
             <Grid item xs={12} md={7}>
               <Typography sx={{ color: "#A7B0C5", lineHeight: 1.9 }}>
-                Whether you serve customers in Pune's neighbourhoods or across the city,
+                Whether you serve customers in Pune&apos;s neighbourhoods or across the city,
                 your marketing should make it easy for people to understand what
                 you offer and what to do next. A clear strategy can combine
                 local and organic search visibility, useful social content,

@@ -24,8 +24,8 @@ export default function LazyContact() {
     if (!el) return;
 
     if (typeof IntersectionObserver === "undefined") {
-      setShow(true);
-      return;
+      const t = setTimeout(() => setShow(true), 0);
+      return () => clearTimeout(t);
     }
 
     const observer = new IntersectionObserver(

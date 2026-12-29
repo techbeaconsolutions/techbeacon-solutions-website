@@ -185,7 +185,7 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
             }}
           >
             A selection of digital products, websites, and business solutions
-            we've designed and developed.
+            we&apos;ve designed and developed.
           </Typography>
         </Box>
 
@@ -496,7 +496,7 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
               },
             }}
           >
-            Let's Build Something
+            Let&apos;s Build Something
           </Button>
         </Box>
       </Container>

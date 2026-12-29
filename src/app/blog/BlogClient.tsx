@@ -435,7 +435,7 @@ export default function BlogClient() {
           </Typography>
 
           <Typography sx={{ color: "#94A3B8", mb: 3, lineHeight: 1.8 }}>
-            Let's build a stronger digital presence for your business.
+            Let&apos;s build a stronger digital presence for your business.
           </Typography>
 
           <Button
@@ -454,7 +454,7 @@ export default function BlogClient() {
               },
             }}
           >
-            Let's Talk
+            Let&apos;s Talk
           </Button>
         </Box>
 
