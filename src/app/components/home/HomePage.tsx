@@ -106,7 +106,7 @@ export default function HomePage() {
               TechBeacon Solutions provides website development, custom
               software development, SEO, digital marketing and AI automation
               services to help businesses build their digital presence
-              and grow. Based in Pune, we work with businesses across India.
+              and grow. Based in Pune, we work with local businesses and startups.
             </Typography>
           </Stack>
 

@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Grow your business with TechBeacon Solutions. Get professional website development, custom software, digital marketing, SEO and AI automation services in Pune and across India.",
+    "Grow your business with TechBeacon Solutions. Get professional website development, custom software, digital marketing, SEO and AI automation services in Pune.",
 
   applicationName: "TechBeacon Solutions",
 
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     "Web Development Services Pune",
     "Digital Marketing Agency Pune",
     "SEO Services Pune",
-    "Custom Software Development India",
+    "Custom Software Development Company Pune",
     "AI Automation Services",
     "Mobile App Development",
     "TechBeacon Solutions",
@@ -114,14 +114,16 @@ export default function RootLayout({
     },
     email: "hello@techbeaconsolutions.com",
     telephone: "+91-9209652754",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Pune",
+      addressRegion: "Maharashtra",
+      addressCountry: "IN",
+    },
     areaServed: [
       {
         "@type": "City",
         name: "Pune",
-      },
-      {
-        "@type": "Country",
-        name: "India",
       },
     ],
     contactPoint: {

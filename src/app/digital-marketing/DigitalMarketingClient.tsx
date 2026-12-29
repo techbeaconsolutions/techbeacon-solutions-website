@@ -624,7 +624,7 @@ export default function DigitalMarketingClient() {
                 A local marketing strategy. Better decisions at every step.
               </Typography>
               <Typography sx={{ mt: 2.5, color: "#A7B0C5", lineHeight: 1.9 }}>
-                Marketing works best when each activity has a purpose. We connect your business goals with a practical plan, measurable actions, and continuous improvement for businesses in Pune and across India.
+                Marketing works best when each activity has a purpose. We connect your business goals with a practical plan, measurable actions, and continuous improvement for businesses in Pune.
               </Typography>
 
               <Button
@@ -716,7 +716,7 @@ export default function DigitalMarketingClient() {
             </Grid>
             <Grid item xs={12} md={7}>
               <Typography sx={{ color: "#A7B0C5", lineHeight: 1.9 }}>
-                Whether you serve customers locally in Pune or across India,
+                Whether you serve customers in Pune's neighbourhoods or across the city,
                 your marketing should make it easy for people to understand what
                 you offer and what to do next. A clear strategy can combine
                 local and organic search visibility, useful social content,

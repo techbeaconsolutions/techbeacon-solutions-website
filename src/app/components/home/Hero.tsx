@@ -189,7 +189,7 @@ const HeroSection = () => {
                 lineHeight: 1.8,
               }}
             >
-              TechBeacon Solutions helps businesses in Pune and across India
+              TechBeacon Solutions helps businesses in Pune
               grow with professional website development, mobile apps,
               custom software, SEO, digital marketing and AI automation.
               Build your digital presence with solutions designed around

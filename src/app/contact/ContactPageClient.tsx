@@ -425,7 +425,7 @@ export default function ContactPage() {
                   />
                   <Box>
                     <Typography sx={{ fontWeight: 700, mb: 0.5 }}>
-                      Based in Pune, serving businesses across India
+                      Based in Pune, serving local businesses
                     </Typography>
                     <Typography
                       sx={{
@@ -434,7 +434,7 @@ export default function ContactPage() {
                         lineHeight: 1.8,
                       }}
                     >
-                      Connect with TechBeacon Solutions in Pune for website development, custom software, SEO, digital marketing, and AI-powered business automation. We also work remotely with businesses across India.
+                      Connect with TechBeacon Solutions in Pune for website development, custom software, SEO, digital marketing, and AI-powered business automation.
                     </Typography>
                   </Box>
                 </Stack>

@@ -77,10 +77,6 @@ const serviceSchema = {
       "@type": "City",
       name: "Pune",
     },
-    {
-      "@type": "Country",
-      name: "India",
-    },
   ],
 };
 
