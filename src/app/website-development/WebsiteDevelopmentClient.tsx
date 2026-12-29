@@ -908,8 +908,7 @@ export default function WebsiteDevelopmentClient() {
               </Grid>
 
               <Typography sx={{ mt: 1.5, color: "#7185A7", fontSize: 11 }}>
-                Replace these concept cards with screenshots of real projects
-                when available.
+                Illustrative design concepts.
               </Typography>
             </Grid>
 
