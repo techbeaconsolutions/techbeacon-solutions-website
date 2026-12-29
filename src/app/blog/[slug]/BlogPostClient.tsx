@@ -188,6 +188,15 @@ export default function BlogPostClient({ blog, related }: Props) {
           ))}
         </Box>
 
+        {blog.serviceHref && (
+          <Typography sx={{ mt: 6, color: "#CBD5E1", lineHeight: 1.8 }}>
+            Related service:{" "}
+            <Link href={blog.serviceHref} style={{ color: "#C4B5FD", fontWeight: 700 }}>
+              {blog.serviceLabel ?? "Learn more"}
+            </Link>
+          </Typography>
+        )}
+
         {/* CTA */}
         <Box
           sx={{
