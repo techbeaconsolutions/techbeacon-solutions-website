@@ -1,5 +1,6 @@
 
 import type { MetadataRoute } from "next";
+import { blogs } from "./lib/blogs";
 
 const BASE_URL = "https://techbeaconsolutions.com";
 
@@ -19,9 +20,18 @@ const routes = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return routes.map(({ path, priority }) => ({
+  const pages: MetadataRoute.Sitemap = routes.map(({ path, priority }) => ({
     url: `${BASE_URL}${path}`,
     changeFrequency: "monthly",
     priority,
   }));
+
+  const posts: MetadataRoute.Sitemap = blogs.map((blog) => ({
+    url: `${BASE_URL}/blog/${blog.slug}`,
+    lastModified: new Date(blog.publishedAt),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  }));
+
+  return [...pages, ...posts];
 }
