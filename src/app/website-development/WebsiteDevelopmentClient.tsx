@@ -190,7 +190,8 @@ export default function WebsiteDevelopmentClient() {
         component="section"
         sx={{
           ...sectionSx,
-          pt: { xs: 7, md: 11 },
+          // clear the fixed site header on mobile/tablet
+          pt: { xs: 12, md: 11 },
           background:
             "radial-gradient(ellipse at 80% 10%, rgba(100,75,230,.12), transparent 40%)",
         }}

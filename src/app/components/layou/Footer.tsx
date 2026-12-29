@@ -64,6 +64,7 @@ export default function Footer() {
 
   const footerLinkStyles = {
     display: "inline-block",
+    py: 0.8,
     color: "rgba(255,255,255,0.62)",
     fontSize: "0.9rem",
     textDecoration: "none",
@@ -81,7 +82,8 @@ export default function Footer() {
         position: "relative",
         overflow: "hidden",
         pt: { xs: 9, md: 11 },
-        pb: 4,
+        // extra room on mobile so the floating buttons never cover footer text
+        pb: { xs: 12, md: 4 },
         background:
           "radial-gradient(circle at 50% 0%, #1e1b4b 0%, #0b1120 70%)",
         color: "#ffffff",
@@ -216,7 +218,7 @@ export default function Footer() {
                 {quickLinks.map((item) => (
                   <Box
                     key={item.label}
-                    sx={{ mb: 1.4 }}
+                    sx={{ mb: 0.4 }}
                   >
                     <MuiLink
                       component={Link}

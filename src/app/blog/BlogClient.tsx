@@ -59,7 +59,8 @@ export default function BlogClient() {
         background:
           "radial-gradient(circle at 50% 0%, rgba(49,46,129,0.3), transparent 40%), #080814",
         color: "#fff",
-        py: { xs: 8, md: 12 },
+        pt: { xs: 11, md: 12 },
+        pb: { xs: 8, md: 12 },
       }}
     >
       <Container maxWidth="lg">

@@ -222,7 +222,7 @@ export default function SoftwareDevelopmentPage() {
       }}
     >
       {/* HERO */}
-      <Box component="section" sx={{ py: { xs: 7, md: 11 } }}>
+      <Box component="section" sx={{ pt: { xs: 12, md: 11 }, pb: { xs: 7, md: 11 } }}>
         <Container maxWidth="lg">
           <Grid container spacing={{ xs: 5, md: 6 }} alignItems="center">
             <Grid item xs={12} md={6}>
