@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     "SEO Services Pune",
     "Custom Software Development Company Pune",
     "AI Automation Services",
-    "Mobile App Development",
+    "SEO Company Pune",
     "TechBeacon Solutions",
   ],
 

@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 import HomePage from "./components/home/HomePage";
 
 export const metadata: Metadata = {
-  title: "Website Development Company in Pune",
+  title: "Website Development, SEO & Software Company in Pune",
 
   description:
-    "TechBeacon Solutions helps businesses grow with professional website development, custom software, digital marketing and SEO services in Pune.",
+    "Pune company for website development, custom software, SEO and local SEO, digital marketing and AI & WhatsApp automation. Get a free consultation.",
 
   alternates: {
     canonical: "/",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "TechBeacon Solutions | Website Development Company in Pune",
+      "TechBeacon Solutions | Website Development, SEO & Software in Pune",
 
     description:
       "Build your digital presence with professional websites, custom software and digital marketing solutions. Let's grow your business.",

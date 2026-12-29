@@ -56,7 +56,6 @@ const contactDetails = [
 const services = [
   "Website Development",
   "Custom Software Development",
-  "Mobile App Development",
   "Digital Marketing",
   "SEO Services & Local SEO",
   "Google Business Profile",

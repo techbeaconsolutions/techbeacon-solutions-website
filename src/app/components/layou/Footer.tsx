@@ -182,7 +182,7 @@ export default function Footer() {
                   maxWidth: 300,
                 }}
               >
-                Your digital growth partner for websites, mobile apps,
+                Your digital growth partner for websites,
                 custom software, AI automation, SEO, and digital marketing.
               </Typography>
 

@@ -7,7 +7,6 @@ import { Box, Button, Container, Typography, Stack } from "@mui/material";
 const HeroSection = () => {
   const services = [
     "Website Development",
-    "Mobile App Development",
     "Custom Software",
     "AI Automation",
     "SEO Services",
@@ -177,7 +176,7 @@ const HeroSection = () => {
               }}
             >
               TechBeacon Solutions helps businesses in Pune
-              grow with professional website development, mobile apps,
+              grow with professional website development,
               custom software, SEO, digital marketing and AI automation.
               Build your digital presence with solutions designed around
               your business goals.

@@ -5,9 +5,9 @@ import { Box, Container, Typography, Grid, Stack } from "@mui/material";
 export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
   const features = [
     {
-      title: "Web & Apps",
+      title: "Web & Software",
       description:
-        "Modern websites and mobile applications built for today's businesses.",
+        "Modern websites and custom software built for today's businesses.",
     },
     {
       title: "Custom Software",
@@ -233,7 +233,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
                     lineHeight: 1.8,
                   }}
                 >
-                  From modern websites and mobile applications to custom
+                  From modern websites to custom
                   software, AI automation, SEO, and digital marketing, we
                   combine technology and creativity to build solutions around
                   your business needs.
