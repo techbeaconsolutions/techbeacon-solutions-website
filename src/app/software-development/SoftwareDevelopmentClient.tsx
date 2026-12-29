@@ -1,12 +1,11 @@
 
 "use client";
 
-import { useState } from "react";
+import ServiceFaq from "../components/services/ServiceFaq";
+import ServiceFinalCta from "../components/services/ServiceFinalCta";
+
 import Link from "next/link";
 import {
-  Accordion,
-  AccordionDetails,
-  AccordionSummary,
   Box,
   Button,
   Card,
@@ -23,10 +22,8 @@ import DashboardRoundedIcon from "@mui/icons-material/DashboardRounded";
 import HubRoundedIcon from "@mui/icons-material/HubRounded";
 import IntegrationInstructionsRoundedIcon from "@mui/icons-material/IntegrationInstructionsRounded";
 import QueryStatsRoundedIcon from "@mui/icons-material/QueryStatsRounded";
-import RocketLaunchRoundedIcon from "@mui/icons-material/RocketLaunchRounded";
 import SecurityRoundedIcon from "@mui/icons-material/SecurityRounded";
 import SupportAgentRoundedIcon from "@mui/icons-material/SupportAgentRounded";
-import ExpandMoreRoundedIcon from "@mui/icons-material/ExpandMoreRounded";
 import WhatsAppIcon from "@mui/icons-material/WhatsApp";
 
 
@@ -224,8 +221,6 @@ function SectionHeading({
 }
 
 export default function SoftwareDevelopmentPage() {
-  const [menuOpen, setMenuOpen] = useState(false);
-
   const contactHref = CONTACT_EMAIL
     ? `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
         "Software Development Enquiry"
@@ -237,14 +232,6 @@ export default function SoftwareDevelopmentPage() {
         "Hi TechBeacon Solutions, I'd like to discuss a software development project."
       )}`
     : "#contact";
-
-  const navItems = [
-    ["Home", "/"],
-    ["Services", "/#services"],
-    ["Portfolio", "/portfolio"],
-    ["About", "/#about"],
-    ["Contact", "#contact"],
-  ];
 
   return (
     <Box
@@ -259,132 +246,6 @@ export default function SoftwareDevelopmentPage() {
         "& *": { boxSizing: "border-box" },
       }}
     >
-      {/* HEADER */}
-      <Box
-        component="header"
-        sx={{
-          borderBottom: "1px solid rgba(142,164,205,0.14)",
-          bgcolor: "rgba(5,11,22,0.9)",
-        }}
-      >
-        <Container maxWidth="lg">
-          <Stack
-            direction="row"
-            alignItems="center"
-            justifyContent="space-between"
-            sx={{ minHeight: 78 }}
-          >
-            <Stack
-              component={Link}
-              href="/"
-              direction="row"
-              spacing={1.2}
-              alignItems="center"
-              sx={{ color: "inherit", textDecoration: "none" }}
-            >
-              <Box
-                sx={{
-                  width: 43,
-                  height: 43,
-                  display: "grid",
-                  placeItems: "center",
-                  borderRadius: "13px",
-                  background: gradient,
-                  fontWeight: 900,
-                }}
-              >
-                TB
-              </Box>
-              <Box>
-                <Typography fontWeight={800}>TechBeacon</Typography>
-                <Typography
-                  sx={{
-                    fontSize: 10,
-                    color: "#AAB7CC",
-                    letterSpacing: "0.18em",
-                  }}
-                >
-                  SOLUTIONS
-                </Typography>
-              </Box>
-            </Stack>
-
-            <Stack
-              direction="row"
-              spacing={3}
-              sx={{ display: { xs: "none", md: "flex" } }}
-            >
-              {navItems.map(([label, href]) => (
-                <Typography
-                  key={label}
-                  component={Link}
-                  href={href}
-                  sx={{
-                    color: label === "Services" ? "#B7A8FF" : "#C2CCDD",
-                    textDecoration: "none",
-                    fontSize: 13,
-                    "&:hover": { color: "#fff" },
-                  }}
-                >
-                  {label}
-                </Typography>
-              ))}
-            </Stack>
-
-            <Button
-              component={Link}
-              href={contactHref}
-              variant="contained"
-              endIcon={<ArrowForwardRoundedIcon />}
-              sx={{
-                display: { xs: "none", sm: "inline-flex" },
-                background: gradient,
-                color: "#fff",
-                borderRadius: "11px",
-                px: 2,
-                py: 1.2,
-                textTransform: "none",
-                fontWeight: 700,
-              }}
-            >
-              Get a Free Quote
-            </Button>
-
-            <Button
-              aria-label="Toggle navigation"
-              onClick={() => setMenuOpen((open) => !open)}
-              sx={{
-                display: { xs: "inline-flex", md: "none" },
-                color: "#fff",
-                minWidth: 42,
-              }}
-            >
-              {menuOpen ? "×" : "☰"}
-            </Button>
-          </Stack>
-
-          {menuOpen && (
-            <Stack sx={{ display: { xs: "flex", md: "none" }, pb: 2 }}>
-              {navItems.map(([label, href]) => (
-                <Button
-                  key={label}
-                  component={Link}
-                  href={href}
-                  onClick={() => setMenuOpen(false)}
-                  sx={{
-                    justifyContent: "flex-start",
-                    color: "#D9E2F3",
-                    textTransform: "none",
-                  }}
-                >
-                  {label}
-                </Button>
-              ))}
-            </Stack>
-          )}
-        </Container>
-      </Box>
-
       {/* HERO */}
       <Box component="section" sx={{ py: { xs: 7, md: 11 } }}>
         <Container maxWidth="lg">
@@ -1058,164 +919,21 @@ export default function SoftwareDevelopmentPage() {
       </Box>
 
       {/* FAQ */}
-      <Box
-        component="section"
-        sx={{
-          ...sectionSx,
-          bgcolor: "rgba(9,19,34,.56)",
-          borderTop: "1px solid rgba(123,148,196,.09)",
-        }}
-      >
-        <Container maxWidth="md">
-          <SectionHeading
-            eyebrow="FAQ"
-            title="Custom software development in Pune: FAQs."
-            description="Answers to common questions about custom software development, project costs, integrations, timelines, and support for businesses in Pune."
-          />
-
-          {faqs.map(({ q, a }) => (
-            <Accordion
-              key={q}
-              disableGutters
-              elevation={0}
-              sx={{
-                mb: 1,
-                color: "#F5F7FF",
-                bgcolor: "rgba(10,21,38,.78)",
-                border: "1px solid rgba(112,140,198,.2)",
-                borderRadius: "12px !important",
-                "&:before": { display: "none" },
-                "&.Mui-expanded": {
-                  borderColor: "rgba(151,125,255,.42)",
-                },
-              }}
-            >
-              <AccordionSummary
-                expandIcon={<ExpandMoreRoundedIcon sx={{ color: "#A995FF" }} />}
-                sx={{ px: 2.5, py: 0.6 }}
-              >
-                <Typography sx={{ fontWeight: 650, fontSize: 15 }}>
-                  {q}
-                </Typography>
-              </AccordionSummary>
-              <AccordionDetails sx={{ px: 2.5, pt: 0, pb: 2.5 }}>
-                <Typography
-                  sx={{ color: "#AAB7CC", fontSize: 14, lineHeight: 1.85 }}
-                >
-                  {a}
-                </Typography>
-              </AccordionDetails>
-            </Accordion>
-          ))}
-        </Container>
-      </Box>
+      <ServiceFaq
+        eyebrow="FAQ"
+        title="Custom software development in Pune: FAQs."
+        description="Answers to common questions about custom software development, project costs, integrations, timelines, and support for businesses in Pune."
+        items={faqs.map(({ q, a }) => ({ question: q, answer: a }))}
+      />
 
       {/* CONTACT CTA */}
-      <Box id="contact" component="section" sx={sectionSx}>
-        <Container maxWidth="lg">
-          <Box
-            sx={{
-              p: { xs: 3, sm: 5, md: 7 },
-              borderRadius: { xs: "22px", md: "30px" },
-              border: "1px solid rgba(153,132,255,.34)",
-              background:
-                "radial-gradient(ellipse at 90% 0%,rgba(106,83,255,.29),transparent 42%),linear-gradient(120deg,#101F38,#0A1222)",
-            }}
-          >
-            <Grid container spacing={3} alignItems="center">
-              <Grid item xs={12} md={8}>
-                <Eyebrow>LET'S BUILD SOMETHING USEFUL</Eyebrow>
-                <Typography
-                  component="h2"
-                  sx={{
-                    ...headingSx,
-                    fontSize: { xs: "2.1rem", sm: "2.8rem", md: "3.4rem" },
-                  }}
-                >
-                  Need custom software for your Pune business?
-                </Typography>
-                <Typography sx={{ mt: 2, color: "#B2C0D6", lineHeight: 1.8 }}>
-                  Tell us what you want to improve, automate, or build. TechBeacon Solutions will discuss your requirements, possible approach, and next steps for your software project.
-                </Typography>
-
-                <Stack
-                  direction={{ xs: "column", sm: "row" }}
-                  spacing={1.5}
-                  sx={{ mt: 3.5 }}
-                >
-                  <Button
-                    component={Link}
-                    href={contactHref}
-                    variant="contained"
-                    endIcon={<ArrowForwardRoundedIcon />}
-                    sx={{
-                      px: 2.6,
-                      py: 1.45,
-                      borderRadius: "11px",
-                      color: "#fff",
-                      fontWeight: 750,
-                      textTransform: "none",
-                      background: gradient,
-                    }}
-                  >
-                    Discuss Your Project
-                  </Button>
-
-                  <Button
-                    component={Link}
-                    href={whatsappHref}
-                    target={WHATSAPP_NUMBER ? "_blank" : undefined}
-                    rel={WHATSAPP_NUMBER ? "noopener noreferrer" : undefined}
-                    startIcon={<WhatsAppIcon />}
-                    variant="outlined"
-                    sx={{
-                      px: 2.4,
-                      py: 1.4,
-                      borderRadius: "11px",
-                      color: "#E5ECFA",
-                      borderColor: "rgba(111,218,177,.6)",
-                      textTransform: "none",
-                      "& .MuiButton-startIcon": { color: "#52D69A" },
-                    }}
-                  >
-                    Chat on WhatsApp
-                  </Button>
-                </Stack>
-              </Grid>
-
-              <Grid item xs={12} md={4}>
-                <Box
-                  sx={{
-                    display: "grid",
-                    placeItems: "center",
-                    width: { xs: 95, md: 150 },
-                    height: { xs: 95, md: 150 },
-                    borderRadius: "35px",
-                    border: "1px solid rgba(172,153,255,.4)",
-                    bgcolor: "rgba(126,105,255,.12)",
-                    mx: { xs: 0, md: "auto" },
-                  }}
-                >
-                  <RocketLaunchRoundedIcon
-                    sx={{ fontSize: { xs: 45, md: 65 }, color: "#B7A5FF" }}
-                  />
-                </Box>
-              </Grid>
-            </Grid>
-          </Box>
-        </Container>
-      </Box>
-
-      {/* FOOTER */}
-      <Box
-        component="footer"
-        sx={{
-          borderTop: "1px solid rgba(142,164,205,.12)",
-          py: 3,
-        }}
-      >
-
-      </Box>
+      <ServiceFinalCta
+        eyebrow="LET'S BUILD SOMETHING USEFUL"
+        title="Need custom software for your Pune business?"
+        description="Tell us what you want to improve, automate, or build. TechBeacon Solutions will discuss your requirements, possible approach, and next steps for your software project."
+        primaryLabel="Discuss Your Project"
+        whatsappMessage="Hi TechBeacon Solutions, I'd like to discuss a software development project."
+      />
     </Box>
   );
 }

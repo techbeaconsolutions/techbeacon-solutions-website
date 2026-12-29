@@ -1,32 +1,21 @@
 "use client";
 
 import { Button } from "@mui/material";
-import { motion } from "framer-motion";
 import CampaignIcon from "@mui/icons-material/Campaign";
 
 export default function FloatingAuditCTA() {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 40 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{
-        duration: 0.6,
-        delay: 0.8,
-      }}
-      style={{
-        position: "fixed",
+    <div className="rv-load" style={{ position: "fixed",
         bottom: 24,
         right: 24,
-        zIndex: 1300,
-      }}
-    >
+        zIndex: 1300, "--rv-y": "40px", "--rv-delay": "0.8s" } as React.CSSProperties}>
       <Button
         variant="contained"
         startIcon={<CampaignIcon />}
         href="https://wa.me/919209652754?text=Hi%20I%20want%20a%20free%20local%20visibility%20audit%20for%20my%20business"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Get a free local visibility audit"
+        aria-label="Get Free Consulting: free local visibility audit on WhatsApp"
         sx={{
           background:
             "linear-gradient(135deg, #0871da, #0cc6e9)",
@@ -76,6 +65,6 @@ export default function FloatingAuditCTA() {
       >
         Get Free Consulting
       </Button>
-    </motion.div>
+    </div>
   );
 }

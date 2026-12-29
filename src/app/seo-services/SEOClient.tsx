@@ -1,13 +1,13 @@
 
 "use client";
 
+import ServiceFaq from "../components/services/ServiceFaq";
+import ServiceFinalCta from "../components/services/ServiceFinalCta";
+
 import React from "react";
 import Link from "next/link";
 
 import {
-  Accordion,
-  AccordionDetails,
-  AccordionSummary,
   Box,
   Button,
   Chip,
@@ -20,7 +20,6 @@ import {
 import {
   ArrowForwardRounded,
   CheckCircleRounded,
-  ExpandMoreRounded,
   InsightsRounded,
   LanguageRounded,
   LinkRounded,
@@ -31,7 +30,6 @@ import {
   TrendingUpRounded,
 } from "@mui/icons-material";
 
-import { motion } from "framer-motion";
 
 const gradient = "linear-gradient(100deg, #3478F6, #9858EF)";
 
@@ -212,11 +210,7 @@ export default function SEOClient() {
         <Container maxWidth="lg">
           <Grid container spacing={6} alignItems="center">
             <Grid item xs={12} md={7}>
-              <motion.div
-                initial={{ opacity: 0, y: 24 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.7 }}
-              >
+              <div className="rv-load" style={{ "--rv-y": "24px", "--rv-d": "0.7s" } as React.CSSProperties}>
                 <Chip
                   icon={<TravelExploreRounded />}
                   label="SEO SERVICES IN PUNE"
@@ -342,16 +336,12 @@ export default function SEOClient() {
                     </Stack>
                   ))}
                 </Stack>
-              </motion.div>
+              </div>
             </Grid>
 
             {/* SEO VISUAL */}
             <Grid item xs={12} md={5}>
-              <motion.div
-                initial={{ opacity: 0, scale: 0.94 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.8, delay: 0.15 }}
-              >
+              <div className="rv-load" style={{ "--rv-s": "0.94", "--rv-d": "0.8s", "--rv-delay": "0.15s" } as React.CSSProperties}>
                 <Box
                   sx={{
                     p: { xs: 2.5, md: 3.5 },
@@ -488,7 +478,7 @@ export default function SEOClient() {
                     </Stack>
                   </Box>
                 </Box>
-              </motion.div>
+              </div>
             </Grid>
           </Grid>
         </Container>
@@ -537,16 +527,7 @@ export default function SEOClient() {
           <Grid container spacing={2.5}>
             {services.map((service, index) => (
               <Grid item xs={12} sm={6} md={4} key={service.number}>
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.15 }}
-                  transition={{
-                    duration: 0.45,
-                    delay: (index % 3) * 0.08,
-                  }}
-                  style={{ height: "100%" }}
-                >
+                <div className="rv" style={{ height: "100%", "--rv-y": "20px", "--rv-d": "0.45s", "--rv-delay": `${(index % 3) * 0.08}s` } as React.CSSProperties}>
                   <Box
                     sx={{
                       height: "100%",
@@ -633,7 +614,7 @@ export default function SEOClient() {
                       ))}
                     </Stack>
                   </Box>
-                </motion.div>
+                </div>
               </Grid>
             ))}
           </Grid>
@@ -1115,143 +1096,21 @@ export default function SEOClient() {
       </Box>
 
       {/* FAQ */}
-      <Box component="section" sx={sectionSx}>
-        <Container maxWidth="md">
-          <Stack spacing={2} sx={{ mb: 5 }} alignItems="center">
-            <Typography
-              sx={{
-                color: "#A99BFF",
-                fontWeight: 750,
-                fontSize: 13,
-                letterSpacing: ".16em",
-              }}
-            >
-              FREQUENTLY ASKED QUESTIONS
-            </Typography>
+      <ServiceFaq
+        eyebrow="FAQ"
+        title="SEO Questions, Answered"
+        description="Understand our SEO approach and what to expect before investing in search optimization."
+        items={faqs}
+      />
 
-            <Typography
-              component="h2"
-              sx={{ ...headingSx, textAlign: "center" }}
-            >
-              SEO Questions, Answered
-            </Typography>
-
-            <Typography
-              sx={{
-                color: "#A7B0C5",
-                textAlign: "center",
-                lineHeight: 1.8,
-              }}
-            >
-              Understand our SEO approach and what to expect before
-              investing in search optimization.
-            </Typography>
-          </Stack>
-
-          {faqs.map((faq) => (
-            <Accordion
-              key={faq.question}
-              disableGutters
-              sx={{
-                mb: 1.5,
-                color: "#F5F7FF",
-                bgcolor: "#0D1220",
-                border: "1px solid rgba(155,169,255,.13)",
-                borderRadius: "12px !important",
-                "&:before": { display: "none" },
-                boxShadow: "none",
-                "&.Mui-expanded": {
-                  borderColor: "rgba(145,124,255,.35)",
-                },
-              }}
-            >
-              <AccordionSummary
-                expandIcon={<ExpandMoreRounded sx={{ color: "#B9ADFF" }} />}
-                sx={{ px: 2.5, py: 1 }}
-              >
-                <Typography sx={{ fontWeight: 650, pr: 2 }}>
-                  {faq.question}
-                </Typography>
-              </AccordionSummary>
-
-              <AccordionDetails
-                sx={{
-                  px: 2.5,
-                  pb: 3,
-                  color: "#A7B0C5",
-                  lineHeight: 1.9,
-                }}
-              >
-                {faq.answer}
-              </AccordionDetails>
-            </Accordion>
-          ))}
-        </Container>
-      </Box>
-
-      {/* FINAL CTA */}
-      <Box component="section" sx={{ pb: { xs: 8, md: 13 } }}>
-        <Container maxWidth="lg">
-          <Box
-            sx={{
-              position: "relative",
-              overflow: "hidden",
-              textAlign: "center",
-              p: { xs: 4, md: 8 },
-              borderRadius: { xs: 4, md: 6 },
-              border: "1px solid rgba(171,158,255,.28)",
-              background:
-                "radial-gradient(ellipse at 15% 10%, rgba(52,120,246,.24), transparent 45%), radial-gradient(ellipse at 90% 90%, rgba(152,88,239,.25), transparent 45%), #101528",
-            }}
-          >
-            <Typography
-              component="h2"
-              sx={{
-                ...headingSx,
-                maxWidth: 800,
-                mx: "auto",
-              }}
-            >
-              Ready to Generate More Business Enquiries from Google?
-            </Typography>
-
-            <Typography
-              sx={{
-                mt: 2,
-                mx: "auto",
-                maxWidth: 650,
-                color: "#A7B0C5",
-                lineHeight: 1.9,
-              }}
-            >
-              Let's discuss your business goals and build an SEO strategy
-              that helps your Pune business improve search visibility,
-              reach relevant customers and generate more enquiries.
-            </Typography>
-
-            <Button
-              component={Link}
-              href="/contact"
-              variant="contained"
-              endIcon={<ArrowForwardRounded />}
-              sx={{
-                mt: 3.5,
-                px: 3.5,
-                py: 1.6,
-                borderRadius: 2.5,
-                background: gradient,
-                color: "#FFF",
-                textTransform: "none",
-                fontWeight: 750,
-                boxShadow: "0 10px 35px rgba(87,91,235,.25)",
-                "&:hover": { opacity: 0.9 },
-              }}
-            >
-              Get Your Free SEO Consultation
-            </Button>
-          </Box>
-        </Container>
-      </Box>
+      {/* CONTACT CTA */}
+      <ServiceFinalCta
+        eyebrow="GET FOUND IN PUNE"
+        title="Ready to Generate More Business Enquiries from Google?"
+        description="Let's discuss your business goals and build an SEO strategy that helps your Pune business improve search visibility, reach relevant customers and generate more enquiries."
+        primaryLabel="Get Your Free SEO Consultation"
+        whatsappMessage="Hi TechBeacon Solutions, I'd like a free SEO consultation for my business in Pune."
+      />
     </Box>
   );
 }

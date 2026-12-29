@@ -10,7 +10,7 @@ import {
 } from "@mui/material";
 
 import Link from "next/link";
-import { motion } from "framer-motion";
+import Image from "next/image";
 
 import EmailIcon from "@mui/icons-material/Email";
 import PhoneIcon from "@mui/icons-material/Phone";
@@ -143,12 +143,7 @@ export default function Footer() {
         >
           {/* COMPANY INFO */}
           <Grid item xs={12} sm={6} md={3}>
-            <motion.div
-              initial={{ opacity: 0, y: 25 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
-            >
+            <div className="rv" style={{ "--rv-y": "25px" } as React.CSSProperties}>
               <Box
                 sx={{
                   mb: 2.5,
@@ -156,20 +151,18 @@ export default function Footer() {
                   alignItems: "center",
                 }}
               >
-                <Box
-                  component="img"
+                <Image
                   src="/favicon.png"
                   alt="TechBeacon Solutions Logo"
-                  sx={{
-                    height: 52,
-                    width: "auto",
-                    display: "block",
-                  }}
+                  width={52}
+                  height={52}
+                  style={{ height: 52, width: "auto", display: "block" }}
                 />
               </Box>
 
               <Typography
                 variant="h6"
+                component="h2"
                 sx={{
                   fontWeight: 800,
                   mb: 1.5,
@@ -201,19 +194,15 @@ export default function Footer() {
                     "linear-gradient(90deg, #0871da, #0cc6e9)",
                 }}
               />
-            </motion.div>
+            </div>
           </Grid>
 
           {/* QUICK LINKS */}
           <Grid item xs={12} sm={6} md={2}>
-            <motion.div
-              initial={{ opacity: 0, y: 25 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              viewport={{ once: true }}
-            >
+            <div className="rv" style={{ "--rv-y": "25px", "--rv-delay": "0.1s" } as React.CSSProperties}>
               <Typography
                 variant="h6"
+                component="h2"
                 sx={{
                   fontWeight: 800,
                   mb: 3,
@@ -240,19 +229,15 @@ export default function Footer() {
                   </Box>
                 ))}
               </Box>
-            </motion.div>
+            </div>
           </Grid>
 
           {/* CONTACT */}
           <Grid item xs={12} sm={6} md={3}>
-            <motion.div
-              initial={{ opacity: 0, y: 25 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              viewport={{ once: true }}
-            >
+            <div className="rv" style={{ "--rv-y": "25px", "--rv-delay": "0.2s" } as React.CSSProperties}>
               <Typography
                 variant="h6"
+                component="h2"
                 sx={{
                   fontWeight: 800,
                   mb: 3,
@@ -353,19 +338,15 @@ export default function Footer() {
                   Pune, Maharashtra, India
                 </Typography>
               </Box>
-            </motion.div>
+            </div>
           </Grid>
 
           {/* SOCIAL MEDIA */}
           <Grid item xs={12} sm={6} md={4}>
-            <motion.div
-              initial={{ opacity: 0, y: 25 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              viewport={{ once: true }}
-            >
+            <div className="rv" style={{ "--rv-y": "25px", "--rv-delay": "0.3s" } as React.CSSProperties}>
               <Typography
                 variant="h6"
+                component="h2"
                 sx={{
                   fontWeight: 800,
                   mb: 3,
@@ -439,7 +420,7 @@ export default function Footer() {
               >
                 Follow us for updates, projects & digital growth tips.
               </Typography>
-            </motion.div>
+            </div>
           </Grid>
         </Grid>
 

@@ -20,7 +20,6 @@ import TrendingUpIcon from "@mui/icons-material/TrendingUp";
 import AllInclusiveIcon from "@mui/icons-material/AllInclusive";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 
-import { motion } from "framer-motion";
 
 interface ValueCardProps {
   icon: ReactNode;
@@ -257,22 +256,7 @@ export default function WhyChooseUs() {
         {/* HEADER */}
         {/* ========================================= */}
 
-        <motion.div
-          initial={{
-            opacity: 0,
-            y: 35,
-          }}
-          whileInView={{
-            opacity: 1,
-            y: 0,
-          }}
-          viewport={{
-            once: true,
-          }}
-          transition={{
-            duration: 0.7,
-          }}
-        >
+        <div className="rv" style={{ "--rv-y": "35px", "--rv-d": "0.7s" } as React.CSSProperties}>
           <Box
             sx={{
               textAlign: "center",
@@ -382,7 +366,7 @@ export default function WhyChooseUs() {
               build, improve and grow their digital presence.
             </Typography>
           </Box>
-        </motion.div>
+        </div>
 
         {/* ========================================= */}
         {/* MAIN CONTENT */}
@@ -401,25 +385,7 @@ export default function WhyChooseUs() {
           {/* ======================================= */}
 
           <Grid item xs={12} md={5}>
-            <motion.div
-              initial={{
-                opacity: 0,
-                x: -45,
-              }}
-              whileInView={{
-                opacity: 1,
-                x: 0,
-              }}
-              viewport={{
-                once: true,
-              }}
-              transition={{
-                duration: 0.7,
-              }}
-              style={{
-                height: "100%",
-              }}
-            >
+            <div className="rv" style={{ height: "100%", "--rv-x": "-45px", "--rv-d": "0.7s" } as React.CSSProperties}>
               <Paper
                 sx={{
                   height: "100%",
@@ -487,25 +453,7 @@ export default function WhyChooseUs() {
                 <Stack spacing={2.2}>
                   {reasons.map(
                     (reason, index) => (
-                      <motion.div
-                        key={reason}
-                        initial={{
-                          opacity: 0,
-                          x: -25,
-                        }}
-                        whileInView={{
-                          opacity: 1,
-                          x: 0,
-                        }}
-                        viewport={{
-                          once: true,
-                        }}
-                        transition={{
-                          duration: 0.5,
-                          delay:
-                            index * 0.12,
-                        }}
-                      >
+                      <div className="rv" key={reason} style={{ "--rv-x": "-25px", "--rv-d": "0.5s", "--rv-delay": `${index * 0.12}s` } as React.CSSProperties}>
                         <Box
                           sx={{
                             display: "flex",
@@ -568,12 +516,12 @@ export default function WhyChooseUs() {
                             {reason}
                           </Typography>
                         </Box>
-                      </motion.div>
+                      </div>
                     )
                   )}
                 </Stack>
               </Paper>
-            </motion.div>
+            </div>
           </Grid>
 
           {/* ======================================= */}
@@ -590,27 +538,7 @@ export default function WhyChooseUs() {
                     sm={6}
                     key={card.title}
                   >
-                    <motion.div
-                      initial={{
-                        opacity: 0,
-                        y: 35,
-                      }}
-                      whileInView={{
-                        opacity: 1,
-                        y: 0,
-                      }}
-                      viewport={{
-                        once: true,
-                      }}
-                      transition={{
-                        duration: 0.6,
-                        delay:
-                          index * 0.12,
-                      }}
-                      style={{
-                        height: "100%",
-                      }}
-                    >
+                    <div className="rv" style={{ height: "100%", "--rv-y": "35px", "--rv-delay": `${index * 0.12}s` } as React.CSSProperties}>
                       <ValueCard
                         icon={card.icon}
                         title={card.title}
@@ -618,7 +546,7 @@ export default function WhyChooseUs() {
                           card.description
                         }
                       />
-                    </motion.div>
+                    </div>
                   </Grid>
                 )
               )}
@@ -630,22 +558,7 @@ export default function WhyChooseUs() {
         {/* COMMITMENT */}
         {/* ========================================= */}
 
-        <motion.div
-          initial={{
-            opacity: 0,
-            y: 35,
-          }}
-          whileInView={{
-            opacity: 1,
-            y: 0,
-          }}
-          viewport={{
-            once: true,
-          }}
-          transition={{
-            duration: 0.7,
-          }}
-        >
+        <div className="rv" style={{ "--rv-y": "35px", "--rv-d": "0.7s" } as React.CSSProperties}>
           <Paper
             sx={{
               mt: {
@@ -896,7 +809,7 @@ export default function WhyChooseUs() {
               Get Free Consultation
             </Button>
           </Paper>
-        </motion.div>
+        </div>
       </Container>
     </Box>
   );

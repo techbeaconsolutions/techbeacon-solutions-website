@@ -18,7 +18,6 @@ import CampaignIcon from "@mui/icons-material/Campaign";
 import Button from "@mui/material/Button";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import Link from "next/link";
-import { motion } from "framer-motion";
 
 export default function ServicesClient() {
   const services = [
@@ -177,12 +176,7 @@ export default function ServicesClient() {
           mb={{ xs: 7, md: 10 }}
           alignItems="center"
         >
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7 }}
-            viewport={{ once: true }}
-          >
+          <div className="rv" style={{ "--rv-y": "20px", "--rv-d": "0.7s" } as React.CSSProperties}>
             <Typography
               sx={{
                 fontSize: "0.8rem",
@@ -194,14 +188,9 @@ export default function ServicesClient() {
             >
               Our Digital Services in Pune
             </Typography>
-          </motion.div>
+          </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.1 }}
-            viewport={{ once: true }}
-          >
+          <div className="rv" style={{ "--rv-y": "25px", "--rv-d": "0.7s", "--rv-delay": "0.1s" } as React.CSSProperties}>
             <Typography
               component="h1"
               sx={{
@@ -227,14 +216,9 @@ export default function ServicesClient() {
                 to Go Digital
               </Box>
             </Typography>
-          </motion.div>
+          </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.2 }}
-            viewport={{ once: true }}
-          >
+          <div className="rv" style={{ "--rv-y": "20px", "--rv-d": "0.7s", "--rv-delay": "0.2s" } as React.CSSProperties}>
             <Typography
               sx={{
                 fontSize: { xs: "1rem", md: "1.15rem" },
@@ -245,7 +229,7 @@ export default function ServicesClient() {
             >
               TechBeacon Solutions provides website development, custom software, SEO, digital marketing, and AI & WhatsApp automation for businesses in Pune. Explore our services and find the right digital solution for your business.
             </Typography>
-          </motion.div>
+          </div>
         </Stack>
 
         {/* =========================
@@ -261,31 +245,7 @@ export default function ServicesClient() {
               md={3}
               key={service.title}
             >
-              <motion.div
-                initial={{
-                  opacity: 0,
-                  y: 45,
-                }}
-                whileInView={{
-                  opacity: 1,
-                  y: 0,
-                }}
-                transition={{
-                  duration: 0.65,
-                  delay: index * 0.08,
-                  ease: "easeOut",
-                }}
-                viewport={{
-                  once: true,
-                  amount: 0.15,
-                }}
-                whileHover={{
-                  y: -8,
-                }}
-                style={{
-                  height: "100%",
-                }}
-              >
+              <div className="rv rv-lift" style={{ height: "100%", "--rv-y": "45px", "--rv-d": "0.65s", "--rv-delay": `${index * 0.08}s`, "--rv-lift": "-8px" } as React.CSSProperties}>
                 <Paper
                   elevation={0}
                   sx={{
@@ -524,7 +484,7 @@ export default function ServicesClient() {
 
                   </Stack>
                 </Paper>
-              </motion.div>
+              </div>
             </Grid>
           ))}
         </Grid>

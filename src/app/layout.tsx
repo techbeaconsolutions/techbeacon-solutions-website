@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
 import { Poppins, DM_Sans } from "next/font/google";
-import {
-  GoogleAnalytics,
-  GoogleTagManager,
-} from "@next/third-parties/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
-import Script from "next/script";
 import Header from "./components/layou/Header";
 import Footer from "./components/layou/Footer";
 import ScrollToTop from "./components/layou/ScrollToTop";
 import FloatingAuditCTA from "./components/layou/FloatingAuditCTA";
 import LeadTracker from "./components/layou/LeadTracker";
+import RevealObserver from "./components/layou/RevealObserver";
 import EmotionRegistry from "./lib/EmotionRegistry";
+import { buildLocalBusinessSchema } from "./lib/business";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -103,41 +101,7 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const organizationSchema = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://techbeaconsolutions.com/#organization",
-    name: "TechBeacon Solutions",
-    url: "https://techbeaconsolutions.com/",
-    logo: {
-      "@type": "ImageObject",
-      url: "https://techbeaconsolutions.com/favicon.png",
-    },
-    email: "hello@techbeaconsolutions.com",
-    telephone: "+91-9209652754",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Pune",
-      addressRegion: "Maharashtra",
-      addressCountry: "IN",
-    },
-    areaServed: [
-      {
-        "@type": "City",
-        name: "Pune",
-      },
-    ],
-    contactPoint: {
-      "@type": "ContactPoint",
-      contactType: "sales",
-      telephone: "+91-9209652754",
-      email: "hello@techbeaconsolutions.com",
-      availableLanguage: ["English", "Hindi", "Marathi"],
-    },
-    sameAs: [
-      "https://www.linkedin.com/company/techbeacon-solutions",
-    ],
-  };
+  const organizationSchema = buildLocalBusinessSchema();
 
   const websiteSchema = {
     "@context": "https://schema.org",
@@ -154,20 +118,11 @@ export default function RootLayout({
   
 return (
   <html lang="en">
-    <head>
-      {/* Google AdSense */}
-      <Script
-        id="google-adsense"
-        async
-        strategy="beforeInteractive"
-        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1494975375164326"
-        crossOrigin="anonymous"
-      />
-    </head>
 
     <body className={`${poppins.variable} ${dmSans.variable}`}>
-      <GoogleTagManager gtmId="GTM-PPNXDRF7" />
-
+      <noscript>
+        <style>{".rv:not(.rv-in){opacity:1}"}</style>
+      </noscript>
       <EmotionRegistry>
         <script
           type="application/ld+json"
@@ -191,6 +146,7 @@ return (
         <ScrollToTop />
         <FloatingAuditCTA />
         <LeadTracker />
+        <RevealObserver />
       </EmotionRegistry>
 
       <GoogleAnalytics gaId="G-TZV72D7D5X" />

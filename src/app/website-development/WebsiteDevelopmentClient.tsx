@@ -1,13 +1,13 @@
 
 "use client";
 
+import ServiceFaq from "../components/services/ServiceFaq";
+import ServiceFinalCta from "../components/services/ServiceFinalCta";
+
 import React from "react";
 import Link from "next/link";
 
 import {
-  Accordion,
-  AccordionDetails,
-  AccordionSummary,
   Box,
   Button,
   Card,
@@ -30,7 +30,6 @@ import ShoppingCartRoundedIcon from "@mui/icons-material/ShoppingCartRounded";
 import SupportAgentRoundedIcon from "@mui/icons-material/SupportAgentRounded";
 import TuneRoundedIcon from "@mui/icons-material/TuneRounded";
 import WhatsAppIcon from "@mui/icons-material/WhatsApp";
-import ExpandMoreRoundedIcon from "@mui/icons-material/ExpandMoreRounded";
 import TravelExploreRoundedIcon from "@mui/icons-material/TravelExploreRounded";
 import CheckCircleRoundedIcon from "@mui/icons-material/CheckCircleRounded";
 import SpeedRoundedIcon from "@mui/icons-material/SpeedRounded";
@@ -1229,177 +1228,21 @@ export default function WebsiteDevelopmentClient() {
       </Box>
 
       {/* FAQ */}
-
-      <Box
-        component="section"
-        sx={{
-          ...sectionSx,
-          borderTop: "1px solid rgba(123,148,196,.09)",
-        }}
-      >
-        <Container maxWidth="md">
-          <SectionTitle
-            eyebrow="WEBSITE DEVELOPMENT FAQ"
-            title="Questions before you get started?"
-            description="Answers to common questions about website development, pricing, timelines and working with TechBeacon Solutions in Pune."
-          />
-
-          {faqs.map(({ q, a }) => (
-            <Accordion
-              key={q}
-              disableGutters
-              elevation={0}
-              sx={{
-                mb: 1,
-                color: "#F5F7FF",
-                bgcolor: "rgba(10,21,38,.78)",
-                border: "1px solid rgba(112,140,198,.2)",
-                borderRadius: "12px !important",
-                "&:before": { display: "none" },
-                "&.Mui-expanded": {
-                  borderColor: "rgba(151,125,255,.42)",
-                },
-              }}
-            >
-              <AccordionSummary
-                expandIcon={
-                  <ExpandMoreRoundedIcon sx={{ color: "#A995FF" }} />
-                }
-                sx={{ px: 2.5, py: 0.6 }}
-              >
-                <Typography sx={{ fontWeight: 650, fontSize: 15 }}>
-                  {q}
-                </Typography>
-              </AccordionSummary>
-
-              <AccordionDetails sx={{ px: 2.5, pt: 0, pb: 2.5 }}>
-                <Typography
-                  sx={{
-                    color: "#AAB7CC",
-                    fontSize: 14,
-                    lineHeight: 1.85,
-                  }}
-                >
-                  {a}
-                </Typography>
-              </AccordionDetails>
-            </Accordion>
-          ))}
-        </Container>
-      </Box>
+      <ServiceFaq
+        eyebrow="WEBSITE DEVELOPMENT FAQ"
+        title="Questions before you get started?"
+        description="Answers to common questions about website development, pricing, timelines and working with TechBeacon Solutions in Pune."
+        items={faqs.map(({ q, a }) => ({ question: q, answer: a }))}
+      />
 
       {/* CONTACT CTA */}
-
-      <Box id="contact" component="section" sx={sectionSx}>
-        <Container maxWidth="lg">
-          <Box
-            sx={{
-              p: { xs: 3, sm: 5, md: 7 },
-              borderRadius: { xs: "22px", md: "30px" },
-              border: "1px solid rgba(153,132,255,.34)",
-              background:
-                "radial-gradient(ellipse at 90% 0%,rgba(106,83,255,.29),transparent 42%),linear-gradient(120deg,#101F38,#0A1222)",
-            }}
-          >
-            <Grid container spacing={3} alignItems="center">
-              <Grid item xs={12} md={8}>
-                <Eyebrow>LET'S BUILD YOUR WEBSITE</Eyebrow>
-
-                <Typography
-                  component="h2"
-                  sx={{
-                    ...headingSx,
-                    fontSize: {
-                      xs: "2.1rem",
-                      sm: "2.8rem",
-                      md: "3.4rem",
-                    },
-                  }}
-                >
-                  Ready to Build a Website for Your Business in Pune?
-                </Typography>
-
-                <Typography
-                  sx={{ mt: 2, color: "#B2C0D6", lineHeight: 1.8 }}
-                >
-                  Tell us about your business, website requirements and
-                  goals. Let's discuss the right website solution for
-                  your next stage of growth.
-                </Typography>
-
-                <Stack
-                  direction={{ xs: "column", sm: "row" }}
-                  spacing={1.5}
-                  sx={{ mt: 3.5 }}
-                >
-                  <Button
-                    component={Link}
-                    href={contactHref}
-                    variant="contained"
-                    endIcon={<ArrowForwardRoundedIcon />}
-                    sx={{
-                      px: 2.6,
-                      py: 1.45,
-                      borderRadius: "11px",
-                      color: "#fff",
-                      fontWeight: 750,
-                      textTransform: "none",
-                      background: gradient,
-                    }}
-                  >
-                    Request a Free Quote
-                  </Button>
-
-                  <Button
-                    component={Link}
-                    href={whatsappHref}
-                    startIcon={<WhatsAppIcon />}
-                    variant="outlined"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    sx={{
-                      px: 2.4,
-                      py: 1.4,
-                      borderRadius: "11px",
-                      color: "#E5ECFA",
-                      borderColor: "rgba(111,218,177,.6)",
-                      textTransform: "none",
-                      "& .MuiButton-startIcon": {
-                        color: "#52D69A",
-                      },
-                    }}
-                  >
-                    Chat on WhatsApp
-                  </Button>
-                </Stack>
-              </Grid>
-
-              <Grid item xs={12} md={4}>
-                <Box
-                  sx={{
-                    display: "grid",
-                    placeItems: "center",
-                    width: { xs: 95, md: 150 },
-                    height: { xs: 95, md: 150 },
-                    borderRadius: "35px",
-                    border: "1px solid rgba(172,153,255,.4)",
-                    bgcolor: "rgba(126,105,255,.12)",
-                    mx: { xs: 0, md: "auto" },
-                  }}
-                >
-                  <RocketLaunchRoundedIcon
-                    sx={{
-                      fontSize: { xs: 45, md: 65 },
-                      color: "#B7A5FF",
-                    }}
-                  />
-                </Box>
-              </Grid>
-            </Grid>
-          </Box>
-        </Container>
-      </Box>
-
+      <ServiceFinalCta
+        eyebrow="LET'S BUILD YOUR WEBSITE"
+        title="Ready to Build a Website for Your Business in Pune?"
+        description="Tell us about your business, website requirements and goals. Let's discuss the right website solution for your next stage of growth."
+        primaryLabel="Request a Free Quote"
+        whatsappMessage="Hi TechBeacon Solutions, I'd like to discuss a website for my business in Pune."
+      />
     </Box>
   );
 }

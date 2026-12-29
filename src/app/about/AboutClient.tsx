@@ -1,7 +1,6 @@
 "use client";
 
 import { Box, Container, Typography, Grid, Stack } from "@mui/material";
-import { motion } from "framer-motion";
 
 export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
   const features = [
@@ -118,12 +117,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
             SECTION HEADER
         ========================= */}
         <Stack spacing={3} textAlign="center" mb={10}>
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true }}
-          >
+          <div className="rv" style={{ "--rv-y": "30px", "--rv-d": "0.8s" } as React.CSSProperties}>
             <Typography
               component={asPage ? "h1" : "h2"}
               sx={{
@@ -146,14 +140,9 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
                 TechBeacon
               </Box>
             </Typography>
-          </motion.div>
+          </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.15 }}
-            viewport={{ once: true }}
-          >
+          <div className="rv" style={{ "--rv-y": "20px", "--rv-d": "0.8s", "--rv-delay": "0.15s" } as React.CSSProperties}>
             <Typography
               sx={{
                 fontSize: { xs: "1rem", md: "1.2rem" },
@@ -167,7 +156,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
               presence through technology, design, automation, and digital
               marketing.
             </Typography>
-          </motion.div>
+          </div>
         </Stack>
 
         {/* =========================
@@ -183,12 +172,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
           ========================= */}
           <Grid item xs={12} md={6}>
             <Stack spacing={3}>
-              <motion.div
-                initial={{ opacity: 0, x: -30 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.7 }}
-                viewport={{ once: true }}
-              >
+              <div className="rv" style={{ "--rv-x": "-30px", "--rv-d": "0.7s" } as React.CSSProperties}>
                 <Typography
                   sx={{
                     fontSize: "0.8rem",
@@ -200,14 +184,9 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
                 >
                   Who We Are
                 </Typography>
-              </motion.div>
+              </div>
 
-              <motion.div
-                initial={{ opacity: 0, x: -30 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.7, delay: 0.1 }}
-                viewport={{ once: true }}
-              >
+              <div className="rv" style={{ "--rv-x": "-30px", "--rv-d": "0.7s", "--rv-delay": "0.1s" } as React.CSSProperties}>
                 <Typography
                   sx={{
                     fontSize: { xs: "2rem", md: "3rem" },
@@ -232,14 +211,9 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
                     Businesses Move Forward
                   </Box>
                 </Typography>
-              </motion.div>
+              </div>
 
-              <motion.div
-                initial={{ opacity: 0, x: -30 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.7, delay: 0.2 }}
-                viewport={{ once: true }}
-              >
+              <div className="rv" style={{ "--rv-x": "-30px", "--rv-d": "0.7s", "--rv-delay": "0.2s" } as React.CSSProperties}>
                 <Typography
                   sx={{
                     color: "#94A3B8",
@@ -250,14 +224,9 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
                   agency helping businesses turn ideas into practical digital
                   experiences.
                 </Typography>
-              </motion.div>
+              </div>
 
-              <motion.div
-                initial={{ opacity: 0, x: -30 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.7, delay: 0.3 }}
-                viewport={{ once: true }}
-              >
+              <div className="rv" style={{ "--rv-x": "-30px", "--rv-d": "0.7s", "--rv-delay": "0.3s" } as React.CSSProperties}>
                 <Typography
                   sx={{
                     color: "#94A3B8",
@@ -269,7 +238,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
                   combine technology and creativity to build solutions around
                   your business needs.
                 </Typography>
-              </motion.div>
+              </div>
             </Stack>
           </Grid>
 
@@ -280,27 +249,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
             <Grid container spacing={3}>
               {features.map((item, index) => (
                 <Grid item xs={12} sm={6} key={item.title}>
-                  <motion.div
-                    initial={{
-                      opacity: 0,
-                      y: 40,
-                    }}
-                    whileInView={{
-                      opacity: 1,
-                      y: 0,
-                    }}
-                    transition={{
-                      duration: 0.6,
-                      delay: index * 0.12,
-                    }}
-                    viewport={{
-                      once: true,
-                      amount: 0.2,
-                    }}
-                    whileHover={{
-                      y: -7,
-                    }}
-                  >
+                  <div className="rv rv-lift" style={{ "--rv-y": "40px", "--rv-delay": `${index * 0.12}s` } as React.CSSProperties}>
                     <Box
                       sx={{
                         position: "relative",
@@ -375,7 +324,7 @@ export default function AboutClient({ asPage = false }: { asPage?: boolean }) {
                         {item.description}
                       </Typography>
                     </Box>
-                  </motion.div>
+                  </div>
                 </Grid>
               ))}
             </Grid>

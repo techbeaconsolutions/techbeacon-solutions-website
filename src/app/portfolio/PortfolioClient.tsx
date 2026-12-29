@@ -8,7 +8,6 @@ import {
   Chip,
   Stack,
 } from "@mui/material";
-import { motion, Variants } from "framer-motion";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import OpenInNewIcon from "@mui/icons-material/OpenInNew";
 import PhoneAndroidIcon from "@mui/icons-material/PhoneAndroid";
@@ -58,25 +57,6 @@ const projects = [
     link: "#",
   },
 ];
-
-const MotionBox = motion.create(Box);
-
-const cardVariants: Variants = {
-  hidden: {
-    opacity: 0,
-    y: 40,
-  },
-
-  visible: (index: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: 0.6,
-      delay: index * 0.12,
-      ease: [0.22, 1, 0.36, 1],
-    },
-  }),
-};
 
 export default function PortfolioClient({ asPage = false }: { asPage?: boolean }) {
   return (
@@ -145,11 +125,8 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
         {/* Section Heading */}
         <Box sx={{ textAlign: "center", mb: { xs: 7, md: 9 } }}>
           <Typography
-            component={motion.div}
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+            className="rv"
+            style={{ "--rv-y": "20px" } as React.CSSProperties}
             sx={{
               display: "inline-block",
               mb: 2,
@@ -164,11 +141,9 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
           </Typography>
 
           <Typography
-            component={asPage ? motion.h1 : motion.h2}
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7, delay: 0.1 }}
+            component={asPage ? "h1" : "h2"}
+            className="rv"
+            style={{ "--rv-y": "25px", "--rv-d": "0.7s", "--rv-delay": "0.1s" } as React.CSSProperties}
             sx={{
               fontSize: {
                 xs: "2.2rem",
@@ -198,11 +173,9 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
           </Typography>
 
           <Typography
-            component={motion.p}
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7, delay: 0.2 }}
+            component="p"
+            className="rv"
+            style={{ "--rv-y": "20px", "--rv-d": "0.7s", "--rv-delay": "0.2s" } as React.CSSProperties}
             sx={{
               maxWidth: 680,
               mx: "auto",
@@ -228,14 +201,10 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
           }}
         >
           {projects.map((project, index) => (
-            <MotionBox
+            <Box
               key={project.title}
-              component={motion.div}
-              custom={index}
-              variants={cardVariants}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.15 }}
+              className="rv"
+              style={{ "--rv-y": "40px", "--rv-delay": `${index * 0.12}s` } as React.CSSProperties}
             >
               <Box
                 sx={{
@@ -352,6 +321,7 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
                 {/* Title */}
                 <Typography
                   variant="h4"
+                  component="h3"
                   sx={{
                     color: "#fff",
                     fontWeight: 800,
@@ -479,17 +449,14 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
                   }}
                 />
               </Box>
-            </MotionBox>
+            </Box>
           ))}
         </Box>
 
         {/* Bottom CTA */}
         <Box
-          component={motion.div}
-          initial={{ opacity: 0, y: 25 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7, delay: 0.2 }}
+          className="rv"
+          style={{ "--rv-y": "25px", "--rv-d": "0.7s", "--rv-delay": "0.2s" } as React.CSSProperties}
           sx={{
             textAlign: "center",
             mt: { xs: 7, md: 9 },

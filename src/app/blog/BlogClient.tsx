@@ -3,6 +3,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import {
   Box,
   Button,
@@ -166,16 +167,22 @@ export default function BlogClient() {
             }}
           >
             <Box
-              component="img"
-              src={featuredBlog.image}
-              alt={featuredBlog.title}
               sx={{
+                position: "relative",
                 width: "100%",
                 height: { xs: 240, md: "100%" },
                 minHeight: { md: 370 },
-                objectFit: "cover",
               }}
-            />
+            >
+              <Image
+                src={featuredBlog.image}
+                alt={featuredBlog.title}
+                fill
+                priority
+                sizes="(max-width: 900px) 100vw, 600px"
+                style={{ objectFit: "cover" }}
+              />
+            </Box>
 
             <Stack
               spacing={2.5}
@@ -309,18 +316,15 @@ export default function BlogClient() {
                 },
               }}
             >
-              <Box
-                component="img"
-                src={blog.image}
-                alt={blog.title}
-                loading="lazy"
-                decoding="async"
-                sx={{
-                  width: "100%",
-                  height: 210,
-                  objectFit: "cover",
-                }}
-              />
+              <Box sx={{ position: "relative", width: "100%", height: 210 }}>
+                <Image
+                  src={blog.image}
+                  alt={blog.title}
+                  fill
+                  sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 380px"
+                  style={{ objectFit: "cover" }}
+                />
+              </Box>
 
               <Box sx={{ p: 3 }}>
                 <Chip
@@ -379,6 +383,19 @@ export default function BlogClient() {
                   }}
                 >
                   Read More
+                  <Box
+                    component="span"
+                    sx={{
+                      position: "absolute",
+                      width: 1,
+                      height: 1,
+                      overflow: "hidden",
+                      clip: "rect(0 0 0 0)",
+                      whiteSpace: "nowrap",
+                    }}
+                  >
+                    &nbsp;about {blog.title}
+                  </Box>
                 </Button>
               </Box>
             </Box>

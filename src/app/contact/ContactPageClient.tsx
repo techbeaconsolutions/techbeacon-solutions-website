@@ -28,9 +28,6 @@ import {
   SendRounded,
   SupportAgentOutlined,
 } from "@mui/icons-material";
-import { motion } from "framer-motion";
-
-const MotionBox = motion(Box);
 
 const contactDetails = [
   {
@@ -110,7 +107,11 @@ const inputStyles = {
   },
 };
 
-export default function ContactPage() {
+export default function ContactPage({
+  asPage = false,
+}: {
+  asPage?: boolean;
+}) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -208,7 +209,7 @@ export default function ContactPage() {
 
   return (
     <Box
-      component="main"
+      component={asPage ? "main" : "div"}
       sx={{
         minHeight: "100vh",
         overflow: "hidden",
@@ -226,10 +227,9 @@ export default function ContactPage() {
         }}
       >
         <Container maxWidth="lg">
-          <MotionBox
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7 }}
+          <Box
+            className="rv-load"
+            style={{ "--rv-y": "24px", "--rv-d": "0.7s" } as React.CSSProperties}
             sx={{ maxWidth: 850, mx: "auto", textAlign: "center" }}
           >
             <Chip
@@ -248,7 +248,7 @@ export default function ContactPage() {
             />
 
             <Typography
-              component="h1"
+              component={asPage ? "h1" : "h2"}
               sx={{
                 fontSize: { xs: "2.7rem", sm: "3.8rem", md: "5rem" },
                 fontWeight: 800,
@@ -285,7 +285,7 @@ export default function ContactPage() {
             >
               Looking for a website development company, custom software partner, SEO team, or digital marketing agency in Pune? Tell us about your goals. We’ll understand your requirements and discuss practical digital solutions for your business.
             </Typography>
-          </MotionBox>
+          </Box>
         </Container>
       </Box>
 
@@ -294,11 +294,9 @@ export default function ContactPage() {
         <Grid container spacing={{ xs: 4, md: 6 }} alignItems="flex-start">
           {/* Left column */}
           <Grid item xs={12} md={5}>
-            <MotionBox
-              initial={{ opacity: 0, x: -24 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.15 }}
-              transition={{ duration: 0.6 }}
+            <Box
+              className="rv"
+              style={{ "--rv-x": "-24px" } as React.CSSProperties}
             >
               <Typography
                 sx={{
@@ -445,16 +443,14 @@ export default function ContactPage() {
                   </Box>
                 </Stack>
               </Paper>
-            </MotionBox>
+            </Box>
           </Grid>
 
           {/* Right column: inquiry form */}
           <Grid item xs={12} md={7}>
-            <MotionBox
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.1 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
+            <Box
+              className="rv"
+              style={{ "--rv-y": "24px", "--rv-delay": "0.1s" } as React.CSSProperties}
             >
               <Paper
                 elevation={0}
@@ -675,7 +671,7 @@ export default function ContactPage() {
                   </Typography>
                 </Stack>
               </Paper>
-            </MotionBox>
+            </Box>
           </Grid>
         </Grid>
       </Container>

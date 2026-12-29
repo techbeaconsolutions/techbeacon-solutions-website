@@ -3,7 +3,6 @@
 
 import React from "react";
 import { Box, Button, Container, Typography, Stack } from "@mui/material";
-import { motion } from "framer-motion";
 
 const HeroSection = () => {
   const services = [
@@ -100,11 +99,7 @@ const HeroSection = () => {
           alignItems="center"
         >
           {/* EYEBROW */}
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-          >
+          <div className="rv-load" style={{ "--rv-y": "15px" } as React.CSSProperties}>
             <Typography
               component="p"
               sx={{
@@ -117,14 +112,10 @@ const HeroSection = () => {
             >
               Digital Solutions for Modern Businesses
             </Typography>
-          </motion.div>
+          </div>
 
           {/* MAIN SEO HEADLINE */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.15 }}
-          >
+          <div className="rv-load" style={{ "--rv-y": "30px", "--rv-d": "0.8s", "--rv-delay": "0.15s" } as React.CSSProperties}>
             <Typography
               component="h1"
               sx={{
@@ -172,14 +163,10 @@ const HeroSection = () => {
                 That Grow Your Business
               </Box>
             </Typography>
-          </motion.div>
+          </div>
 
           {/* DESCRIPTION */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.35 }}
-          >
+          <div className="rv-load" style={{ "--rv-y": "20px", "--rv-d": "0.8s", "--rv-delay": "0.35s" } as React.CSSProperties}>
             <Typography
               component="p"
               sx={{
@@ -195,14 +182,10 @@ const HeroSection = () => {
               Build your digital presence with solutions designed around
               your business goals.
             </Typography>
-          </motion.div>
+          </div>
 
           {/* CTA BUTTONS */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6, delay: 0.5 }}
-          >
+          <div className="rv-load" style={{ "--rv-s": "0.95", "--rv-delay": "0.5s" } as React.CSSProperties}>
             <Stack
               direction={{ xs: "column", sm: "row" }}
               spacing={2}
@@ -267,15 +250,10 @@ const HeroSection = () => {
                 View Our Work
               </Button>
             </Stack>
-          </motion.div>
+          </div>
 
           {/* SERVICE STRIP */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.7 }}
-            style={{ width: "100%" }}
-          >
+          <div className="rv-load" style={{ width: "100%", "--rv-y": "20px", "--rv-d": "0.8s", "--rv-delay": "0.7s" } as React.CSSProperties}>
             <Box
               component="ul"
               aria-label="TechBeacon Solutions services"
@@ -328,7 +306,7 @@ const HeroSection = () => {
                 </Box>
               ))}
             </Box>
-          </motion.div>
+          </div>
         </Stack>
       </Container>
     </Box>

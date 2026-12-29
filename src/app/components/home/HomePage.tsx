@@ -1,14 +1,12 @@
 
-"use client";
-
-import { Box, Button, Container, Typography, Stack } from "@mui/material";
-import Link from "next/link";
+import { Box, Container, Typography, Stack } from "@mui/material";
+import LinkButton from "../common/LinkButton";
 
 import Hero from "./Hero";
 import AboutSection from "../../about/AboutClient";
 import PortfolioSection from "../../portfolio/PortfolioClient";
 import WhyChooseUs from "./WhyChooseUs";
-import Contact from "../../contact/ContactPageClient";
+import LazyContact from "./LazyContact";
 
 const services = [
   {
@@ -50,7 +48,7 @@ const services = [
 
 export default function HomePage() {
   return (
-    <>
+    <main>
       {/* Hero Section */}
       <section id="home" aria-label="TechBeacon Solutions introduction">
         <Hero />
@@ -165,8 +163,7 @@ export default function HomePage() {
                   {service.description}
                 </Typography>
 
-                <Button
-                  component={Link}
+                <LinkButton
                   href={service.href}
                   variant="text"
                   aria-label={service.linkText}
@@ -182,15 +179,14 @@ export default function HomePage() {
                   }}
                 >
                   {service.linkText} →
-                </Button>
+                </LinkButton>
               </Box>
             ))}
           </Box>
 
           {/* All Services CTA */}
           <Stack alignItems="center" mt={5}>
-            <Button
-              component={Link}
+            <LinkButton
               href="/services"
               variant="outlined"
               sx={{
@@ -207,7 +203,7 @@ export default function HomePage() {
               }}
             >
               View All Services →
-            </Button>
+            </LinkButton>
           </Stack>
         </Container>
       </Box>
@@ -240,8 +236,8 @@ export default function HomePage() {
         id="contact"
         aria-label="Contact TechBeacon Solutions"
       >
-        <Contact />
+        <LazyContact />
       </Box>
-    </>
+    </main>
   );
 }

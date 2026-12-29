@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import {
   Box,
   Button,
@@ -116,22 +117,25 @@ export default function BlogPostClient({ blog, related }: Props) {
           </Box>
 
           <Box
-            component="img"
-            src={blog.image}
-            alt={blog.title}
-            width={1200}
-            height={675}
-            decoding="async"
             sx={{
+              position: "relative",
               width: "100%",
-              height: "auto",
               aspectRatio: "16 / 9",
-              objectFit: "cover",
+              overflow: "hidden",
               borderRadius: 3,
               border: "1px solid rgba(148,163,184,0.16)",
               mb: 6,
             }}
-          />
+          >
+            <Image
+              src={blog.image}
+              alt={blog.title}
+              fill
+              priority
+              sizes="(max-width: 900px) 100vw, 900px"
+              style={{ objectFit: "cover" }}
+            />
+          </Box>
 
           {blog.content.map((section, index) => (
             <Box component="section" key={index} sx={{ mb: 5 }}>
@@ -286,16 +290,15 @@ export default function BlogPostClient({ blog, related }: Props) {
                     },
                   }}
                 >
-                  <Box
-                    component="img"
-                    src={post.image}
-                    alt={post.title}
-                    loading="lazy"
-                    decoding="async"
-                    width={1200}
-                    height={675}
-                    sx={{ width: "100%", height: 170, objectFit: "cover" }}
-                  />
+                  <Box sx={{ position: "relative", width: "100%", height: 170 }}>
+                    <Image
+                      src={post.image}
+                      alt={post.title}
+                      fill
+                      sizes="(max-width: 600px) 100vw, 450px"
+                      style={{ objectFit: "cover" }}
+                    />
+                  </Box>
                   <Box sx={{ p: 2.5 }}>
                     <Typography sx={{ color: "#C4B5FD", fontSize: "0.75rem", mb: 1 }}>
                       {post.category} · {post.readTime}
