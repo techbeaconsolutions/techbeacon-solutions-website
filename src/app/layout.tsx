@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Poppins, DM_Sans } from "next/font/google";
-import { GoogleAnalytics } from "@next/third-parties/google";
+import Analytics from "./components/common/Analytics";
 import "./globals.css";
 import Header from "./components/layou/Header";
 import Footer from "./components/layou/Footer";
@@ -149,7 +149,7 @@ return (
         <RevealObserver />
       </EmotionRegistry>
 
-      <GoogleAnalytics gaId="G-TZV72D7D5X" />
+      <Analytics gaId="G-TZV72D7D5X" />
     </body>
   </html>
 );

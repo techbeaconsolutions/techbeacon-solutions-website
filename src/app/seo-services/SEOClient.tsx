@@ -24,7 +24,6 @@ import {
   CheckCircleRounded,
   InsightsRounded,
   LanguageRounded,
-  LinkRounded,
   QueryStatsRounded,
   SearchRounded,
   SpeedRounded,

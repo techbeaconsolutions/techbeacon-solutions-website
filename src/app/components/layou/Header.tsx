@@ -455,11 +455,4 @@ const mobileItemStyles = {
   },
 };
 
-// Keep the scroll listener separate so it can clean up correctly.
 
-
-function requireReactHooks() {
-  return { useEffect: requireEffect };
-}
-
-import { useEffect as requireEffect } from "react";

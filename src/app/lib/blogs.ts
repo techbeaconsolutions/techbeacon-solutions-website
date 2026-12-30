@@ -131,7 +131,7 @@ export const blogs: BlogPost[] = [
     author: "TechBeacon Solutions",
     publishedAt: "2026-12-29",
     readTime: "7 min read",
-    image: "/blogs/business-website.jpg",
+    image: "/blogs/website-cost.jpg",
     featured: false,
     serviceHref: "/website-development",
     serviceLabel: "Website Development in Pune",
@@ -204,7 +204,7 @@ export const blogs: BlogPost[] = [
     author: "TechBeacon Solutions",
     publishedAt: "2026-12-29",
     readTime: "7 min read",
-    image: "/blogs/seo-growth.jpg",
+    image: "/blogs/local-seo.jpg",
     featured: false,
     serviceHref: "/seo-services",
     serviceLabel: "SEO and Local SEO Services in Pune",
@@ -269,7 +269,7 @@ export const blogs: BlogPost[] = [
     author: "TechBeacon Solutions",
     publishedAt: "2026-12-29",
     readTime: "6 min read",
-    image: "/blogs/ai-automation.jpg",
+    image: "/blogs/whatsapp.jpg",
     featured: false,
     serviceHref: "/ai-automation",
     serviceLabel: "AI and WhatsApp Automation in Pune",
@@ -335,7 +335,7 @@ export const blogs: BlogPost[] = [
     author: "TechBeacon Solutions",
     publishedAt: "2026-12-29",
     readTime: "7 min read",
-    image: "/blogs/seo-growth.jpg",
+    image: "/blogs/digital-marketing.jpg",
     featured: false,
     serviceHref: "/digital-marketing",
     serviceLabel: "Digital Marketing Services in Pune",
@@ -402,7 +402,7 @@ export const blogs: BlogPost[] = [
     author: "TechBeacon Solutions",
     publishedAt: "2026-12-29",
     readTime: "7 min read",
-    image: "/blogs/business-website.jpg",
+    image: "/blogs/custom-software.jpg",
     featured: false,
     serviceHref: "/software-development",
     serviceLabel: "Custom Software Development in Pune",
@@ -463,6 +463,157 @@ export const blogs: BlogPost[] = [
         heading: "Talk It Through First",
         paragraphs: [
           "A short discussion about your process often shows whether a ready-made tool is enough. TechBeacon Solutions can review your workflow and tell you honestly if custom software is worth it.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "get-more-enquiries-from-your-website",
+    title: "How to Get More Enquiries From Your Business Website",
+    description:
+      "Practical changes that turn website visitors into enquiries: clear calls to action, WhatsApp buttons, faster pages and trust signals.",
+    category: "Website Development",
+    author: "TechBeacon Solutions",
+    publishedAt: "2026-12-30",
+    readTime: "6 min read",
+    image: "/blogs/more-enquiries.jpg",
+    featured: false,
+    serviceHref: "/website-development",
+    serviceLabel: "Website Development in Pune",
+    content: [
+      {
+        heading: "Traffic Is Not the Same as Enquiries",
+        paragraphs: [
+          "Many business websites get visitors but few calls or messages. Usually the problem is not the number of visitors. It is that people cannot quickly see what you do, why they should trust you and how to contact you.",
+        ],
+      },
+      {
+        heading: "1. Say What You Do in the First Screen",
+        paragraphs: [
+          "A visitor decides within seconds whether they are in the right place. Your top heading should state the service and the location, for example website development in Pune, followed by one short line on who it helps and a clear button.",
+        ],
+      },
+      {
+        heading: "2. Make Contact Effortless",
+        paragraphs: [
+          "Every extra step loses people. Offer the contact method your customers already use.",
+        ],
+        bullets: [
+          "A WhatsApp button that opens a chat with a prefilled message.",
+          "A tap-to-call phone number on mobile.",
+          "A short contact form asking only for name, phone and requirement.",
+          "Contact details visible in the header or footer on every page.",
+        ],
+      },
+      {
+        heading: "3. Add Clear Calls to Action",
+        paragraphs: [
+          "Tell visitors what to do next on every page. Use specific button text such as Get a Free Quote or Chat on WhatsApp instead of Submit or Click Here. Place one after each major section, not only at the bottom.",
+        ],
+      },
+      {
+        heading: "4. Build Trust Honestly",
+        paragraphs: [
+          "People hesitate to contact a business they do not know. Show real proof only.",
+        ],
+        bullets: [
+          "Genuine reviews and testimonials, with permission.",
+          "Examples of your actual work.",
+          "Your business details, location and the people behind the business.",
+          "Clear pricing guidance or an explanation of how quotes work.",
+        ],
+      },
+      {
+        heading: "5. Make the Site Fast and Mobile-Friendly",
+        paragraphs: [
+          "Most visitors in India browse on phones, often on average connections. A slow page loses people before they read anything. Compress images, avoid heavy sliders and test your pages on a real phone.",
+        ],
+      },
+      {
+        heading: "6. Answer Common Questions",
+        paragraphs: [
+          "A short FAQ section removes doubts about price, timelines and process. It also helps search engines understand your page and can appear directly in search results.",
+        ],
+      },
+      {
+        heading: "7. Measure and Improve",
+        paragraphs: [
+          "Track how many people click the call and WhatsApp buttons and submit the form. With Google Analytics you can see which pages bring enquiries and which lose visitors, then improve those pages one at a time.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "google-business-profile-setup-pune",
+    title: "Google Business Profile Setup Guide for Pune Businesses",
+    description:
+      "How to create, verify and optimise a Google Business Profile for a Pune business, including service-area profiles and common mistakes.",
+    category: "SEO",
+    author: "TechBeacon Solutions",
+    publishedAt: "2026-12-30",
+    readTime: "6 min read",
+    image: "/blogs/business-profile.jpg",
+    featured: false,
+    serviceHref: "/seo-services",
+    serviceLabel: "SEO and Local SEO Services in Pune",
+    content: [
+      {
+        heading: "What a Google Business Profile Does",
+        paragraphs: [
+          "A Google Business Profile is the free listing that appears on Google Search and Maps when people look for your business or for a service nearby. It shows your name, phone, website, reviews, photos and hours, and it is one of the strongest local SEO assets you can have.",
+        ],
+      },
+      {
+        heading: "Step 1: Create the Profile",
+        bullets: [
+          "Sign in with a Google account that you control long term, not a personal account of an employee who may leave.",
+          "Search for your business on Google Maps. If it already exists, claim it instead of creating a duplicate.",
+          "Enter your exact business name as it appears on your signboard and website. Do not add keywords or locations to the name.",
+          "Choose a primary category that best describes your main service.",
+        ],
+      },
+      {
+        heading: "Shop Address or Service Area?",
+        paragraphs: [
+          "If customers visit you, add your address. If you travel to customers or work from home and do not want your address public, you can set up a service-area business and list the areas you serve, such as Pune and nearby areas. Google may still ask you to verify the address privately.",
+        ],
+      },
+      {
+        heading: "Step 2: Verify It",
+        paragraphs: [
+          "Google will ask you to verify that the business is real. Depending on your case, this can be a postcard, a phone call, an email or a short video. Follow the steps Google shows. Do not rely on anyone who offers to verify for you in exchange for payment.",
+        ],
+      },
+      {
+        heading: "Step 3: Complete Every Section",
+        bullets: [
+          "Phone number and website link, using the same details as your website.",
+          "Opening hours, including holidays.",
+          "A short description of what you do in natural language.",
+          "Your services, with simple descriptions.",
+          "Real photos: your work, team, premises or products.",
+        ],
+      },
+      {
+        heading: "Step 4: Get Reviews and Reply to Them",
+        paragraphs: [
+          "Share your profile review link with happy customers after a job is done. Reply politely to every review, including critical ones. Never buy reviews or offer rewards for them, as this goes against Google's policies.",
+        ],
+      },
+      {
+        heading: "Step 5: Keep It Active",
+        paragraphs: [
+          "Post updates, offers or news every few weeks, answer questions and keep your hours accurate. Profiles that are kept up to date are more useful to customers and look more trustworthy.",
+        ],
+      },
+      {
+        heading: "Common Mistakes to Avoid",
+        bullets: [
+          "Stuffing keywords into the business name.",
+          "Creating duplicate profiles for the same business.",
+          "Using a virtual office or fake address.",
+          "Leaving the profile unverified or unchanged for months.",
+          "Inconsistent phone number or name between the profile and website.",
         ],
       },
     ],

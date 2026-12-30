@@ -1,5 +1,3 @@
-import { sendGAEvent } from "@next/third-parties/google";
-
 export type LeadEvent =
   | "whatsapp_click"
   | "phone_click"
@@ -21,7 +19,14 @@ export function trackLead(
     Object.entries(params).filter(([, value]) => value !== undefined),
   );
 
-  sendGAEvent("event", event, {
+  // gtag() must push the `arguments` object itself, so a plain function is used.
+  const w = window as unknown as { dataLayer?: unknown[] };
+  w.dataLayer = w.dataLayer || [];
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  (function gtag(..._args: unknown[]) {
+    // eslint-disable-next-line prefer-rest-params
+    w.dataLayer!.push(arguments);
+  })("event", event, {
     page_path: window.location.pathname,
     ...cleaned,
   });

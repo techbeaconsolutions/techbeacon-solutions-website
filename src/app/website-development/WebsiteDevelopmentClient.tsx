@@ -34,7 +34,6 @@ import TuneRoundedIcon from "@mui/icons-material/TuneRounded";
 import WhatsAppIcon from "@mui/icons-material/WhatsApp";
 import TravelExploreRoundedIcon from "@mui/icons-material/TravelExploreRounded";
 import CheckCircleRoundedIcon from "@mui/icons-material/CheckCircleRounded";
-import SpeedRoundedIcon from "@mui/icons-material/SpeedRounded";
 
 const gradient = "linear-gradient(100deg, #3478F6, #9858EF)";
 

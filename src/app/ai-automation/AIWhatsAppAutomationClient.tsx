@@ -26,7 +26,6 @@ import {
   HubRounded,
   MarkChatUnreadRounded,
   PsychologyRounded,
-  QueryStatsRounded,
   ScheduleRounded,
   SupportAgentRounded,
   SyncAltRounded,
