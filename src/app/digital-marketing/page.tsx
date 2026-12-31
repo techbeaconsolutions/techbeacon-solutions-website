@@ -36,11 +36,6 @@ export const metadata: Metadata = {
     canonical: PAGE_URL,
   },
 
-  robots: {
-    index: true,
-    follow: true,
-  },
-
   openGraph: {
     title: "Digital Marketing Agency in Pune | TechBeacon Solutions",
     description:
