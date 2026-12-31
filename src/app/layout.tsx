@@ -123,7 +123,7 @@ export default function RootLayout({
 
   
 return (
-  <html lang="en">
+  <html lang="en-IN">
 
     <body className={`${poppins.variable} ${dmSans.variable}`}>
       <noscript>
