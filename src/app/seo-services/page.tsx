@@ -36,6 +36,7 @@ export const metadata: Metadata = {
     url: "https://techbeaconsolutions.com/seo-services",
     siteName: "TechBeacon Solutions",
     type: "website",
+    images: [{ url: "/social-preview.jpg", width: 1200, height: 630, alt: "TechBeacon Solutions" }],
     locale: "en_IN",
   },
   twitter: {

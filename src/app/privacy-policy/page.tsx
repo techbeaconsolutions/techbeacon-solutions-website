@@ -5,6 +5,16 @@ export const metadata: Metadata = {
   description:
     "How TechBeacon Solutions collects, uses and protects your information when you use our website or contact us.",
   alternates: { canonical: "/privacy-policy" },
+  openGraph: {
+    title: "Privacy Policy | TechBeacon Solutions",
+    description:
+      "How TechBeacon Solutions collects, uses and protects your information when you use our website or contact us.",
+    url: "https://techbeaconsolutions.com/privacy-policy",
+    siteName: "TechBeacon Solutions",
+    locale: "en_IN",
+    type: "website",
+    images: [{ url: "/social-preview.jpg", width: 1200, height: 630, alt: "TechBeacon Solutions" }],
+  },
 };
 
 export default function PrivacyPolicy() {

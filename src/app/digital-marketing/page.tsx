@@ -49,6 +49,7 @@ export const metadata: Metadata = {
     siteName: "TechBeacon Solutions",
     locale: "en_IN",
     type: "website",
+    images: [{ url: "/social-preview.jpg", width: 1200, height: 630, alt: "TechBeacon Solutions" }],
   },
 
   twitter: {
