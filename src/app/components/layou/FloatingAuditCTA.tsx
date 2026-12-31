@@ -5,7 +5,7 @@ import CampaignIcon from "@mui/icons-material/Campaign";
 
 export default function FloatingAuditCTA() {
   return (
-    <div className="rv-load" style={{ position: "fixed",
+    <div className="rv-load floating-ui" style={{ position: "fixed",
         bottom: 24,
         right: 24,
         zIndex: 1300, "--rv-y": "40px", "--rv-delay": "0.8s" } as React.CSSProperties}>

@@ -132,3 +132,10 @@ a {
     animation: none;
   }
 }
+
+/* Hide the floating buttons while the mobile menu drawer is open */
+body:has(.MuiDrawer-root) .floating-ui {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}

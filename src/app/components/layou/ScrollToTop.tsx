@@ -39,6 +39,7 @@ const ScrollToTop = () => {
         size={isMobile ? "medium" : "large"}
         onClick={handleClick}
         aria-label="Scroll back to top"
+        className="floating-ui"
         sx={{
           position: "fixed",
 
