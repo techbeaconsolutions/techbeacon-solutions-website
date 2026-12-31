@@ -244,7 +244,7 @@ export default function ContactPage({
                 backgroundColor: "rgba(139,124,255,0.09)",
                 fontWeight: 700,
                 letterSpacing: "1.2px",
-                fontSize: 11,
+                fontSize: 12,
               }}
             />
 

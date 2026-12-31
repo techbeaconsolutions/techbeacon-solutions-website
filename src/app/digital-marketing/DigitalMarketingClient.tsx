@@ -548,7 +548,7 @@ export default function DigitalMarketingClient() {
                             color: "#B9C3DB",
                             bgcolor: "rgba(255,255,255,.045)",
                             border: "1px solid rgba(255,255,255,.07)",
-                            fontSize: 11,
+                            fontSize: 12,
                           }}
                         />
                       ))}

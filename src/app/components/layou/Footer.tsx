@@ -21,7 +21,6 @@ import FacebookIcon from "@mui/icons-material/Facebook";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import WhatsAppIcon from "@mui/icons-material/WhatsApp";
 
-import ArrowUpwardIcon from "@mui/icons-material/ArrowUpward";
 
 export default function Footer() {
   const quickLinks = [
@@ -55,16 +54,10 @@ export default function Footer() {
     },
   ];
 
-  const scrollToTop = () => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
-  };
-
   const footerLinkStyles = {
-    display: "inline-block",
-    py: 0.8,
+    display: "inline-flex",
+    alignItems: "center",
+    minHeight: 44,
     color: "rgba(255,255,255,0.62)",
     fontSize: "0.9rem",
     textDecoration: "none",
@@ -270,6 +263,10 @@ export default function Footer() {
                   href="mailto:hello@techbeacon.com"
                   underline="none"
                   sx={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    minHeight: 44,
+                    my: "-11px",
                     color: "rgba(255,255,255,0.65)",
                     fontSize: "0.88rem",
                     lineHeight: 1.5,
@@ -303,6 +300,10 @@ export default function Footer() {
                   href="tel:+919209652754"
                   underline="none"
                   sx={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    minHeight: 44,
+                    my: "-11px",
                     color: "rgba(255,255,255,0.65)",
                     fontSize: "0.88rem",
                     transition: "0.25s",
@@ -460,7 +461,7 @@ export default function Footer() {
               component={Link}
               href="/privacy-policy"
               underline="hover"
-              sx={{ color: "inherit", display: "inline-block", py: 0.8 }}
+              sx={{ color: "inherit", display: "inline-flex", alignItems: "center", minHeight: 44 }}
             >
               Privacy Policy
             </MuiLink>
@@ -541,28 +542,6 @@ export default function Footer() {
             </Typography>
           </Box>
 
-          {/* BACK TO TOP */}
-          <IconButton
-            onClick={scrollToTop}
-            aria-label="Back to top"
-            sx={{
-              width: 38,
-              height: 38,
-              color: "#0cc6e9",
-              border: "1px solid rgba(12,198,233,0.2)",
-              background: "rgba(12,198,233,0.05)",
-              transition: "all 0.3s ease",
-              "&:hover": {
-                color: "#ffffff",
-                background:
-                  "linear-gradient(135deg, #0871da, #0cc6e9)",
-                borderColor: "#0cc6e9",
-                transform: "translateY(-3px)",
-              },
-            }}
-          >
-            <ArrowUpwardIcon sx={{ fontSize: 18 }} />
-          </IconButton>
         </Box>
       </Container>
     </Box>

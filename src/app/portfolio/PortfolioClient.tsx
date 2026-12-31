@@ -298,7 +298,7 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
                       background: "rgba(139,92,246,0.1)",
                       border: "1px solid rgba(139,92,246,0.2)",
                       fontWeight: 600,
-                      fontSize: "0.72rem",
+                      fontSize: "0.75rem",
                     }}
                   />
                 </Box>
@@ -371,7 +371,7 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
                         background: "rgba(255,255,255,0.05)",
                         border:
                           "1px solid rgba(255,255,255,0.08)",
-                        fontSize: "0.72rem",
+                        fontSize: "0.75rem",
                       }}
                     />
                   ))}

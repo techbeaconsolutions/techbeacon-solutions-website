@@ -380,7 +380,7 @@ export default function AIWhatsAppAutomationClient() {
                               sx={{
                                 mt: 0.5,
                                 color: "#9EAAC2",
-                                fontSize: 11,
+                                fontSize: 12,
                                 lineHeight: 1.7,
                               }}
                             >
@@ -390,7 +390,7 @@ export default function AIWhatsAppAutomationClient() {
                           <Typography
                             sx={{
                               color: "#66728B",
-                              fontSize: 11,
+                              fontSize: 12,
                               fontWeight: 800,
                             }}
                           >
@@ -567,7 +567,7 @@ export default function AIWhatsAppAutomationClient() {
                             color: "#B9C3DB",
                             bgcolor: "rgba(255,255,255,.045)",
                             border: "1px solid rgba(255,255,255,.07)",
-                            fontSize: 11,
+                            fontSize: 12,
                           }}
                         />
                       ))}

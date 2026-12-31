@@ -49,7 +49,7 @@ export default function ServiceFinalCta({
                   border: "1px solid rgba(151,126,255,0.3)",
                   fontWeight: 800,
                   letterSpacing: "0.08em",
-                  fontSize: 11,
+                  fontSize: 12,
                   borderRadius: "8px",
                 }}
               />

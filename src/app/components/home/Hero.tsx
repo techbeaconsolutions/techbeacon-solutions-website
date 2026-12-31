@@ -102,7 +102,7 @@ const HeroSection = () => {
             <Typography
               component="p"
               sx={{
-                fontSize: { xs: "0.7rem", md: "0.8rem" },
+                fontSize: { xs: "0.75rem", md: "0.8rem" },
                 fontWeight: 600,
                 letterSpacing: "0.22em",
                 textTransform: "uppercase",
@@ -277,7 +277,7 @@ const HeroSection = () => {
                     py: 0.9,
                     borderRadius: "999px",
                     fontSize: {
-                      xs: "0.7rem",
+                      xs: "0.75rem",
                       md: "0.75rem",
                     },
                     fontWeight: 500,
