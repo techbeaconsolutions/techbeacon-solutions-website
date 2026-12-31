@@ -257,7 +257,7 @@ export default function ContactPage({
                 letterSpacing: "-2.5px",
               }}
             >
-              Contact TechBeacon Solutions
+              Contact TechBeacon Solutions{" "}
               <Box
                 component="span"
                 sx={{
