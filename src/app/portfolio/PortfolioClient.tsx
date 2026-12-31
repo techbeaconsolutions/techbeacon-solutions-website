@@ -45,6 +45,7 @@ const projects = [
     icon: <DashboardIcon />,
     technologies: ["Node.js", "Express", "MongoDB"],
     link: "#",
+    label: "Internal project, not publicly available",
   },
   {
     title: "Elite Interiors",
@@ -55,6 +56,7 @@ const projects = [
     icon: <DesignServicesIcon />,
     technologies: ["Next.js", "MUI", "Responsive Design"],
     link: "#",
+    label: "Design concept",
   },
 ];
 
@@ -383,41 +385,36 @@ export default function PortfolioClient({ asPage = false }: { asPage?: boolean }
                     zIndex: 1,
                   }}
                 >
-                  <Button
-                    href={project.link}
-                    target={
-                      project.link !== "#" ? "_blank" : undefined
-                    }
-                    rel={
-                      project.link !== "#"
-                        ? "noopener noreferrer"
-                        : undefined
-                    }
-                    disabled={project.link === "#"}
-                    endIcon={
-                      project.link !== "#" ? (
-                        <OpenInNewIcon fontSize="small" />
-                      ) : (
-                        <ArrowForwardIcon fontSize="small" />
-                      )
-                    }
-                    sx={{
-                      px: 0,
-                      color: "#a78bfa",
-                      fontWeight: 700,
-                      textTransform: "none",
-                      "&:hover": {
-                        background: "transparent",
-                        color: "#c4b5fd",
-                      },
-                      // links not published yet: keep the label readable
-                      "&.Mui-disabled": {
-                        color: "rgba(255,255,255,0.4)",
-                      },
-                    }}
-                  >
-                    View Project
-                  </Button>
+                  {project.link === "#" ? (
+                    <Typography
+                      sx={{
+                        color: "rgba(255,255,255,0.55)",
+                        fontWeight: 600,
+                        fontSize: "0.95rem",
+                      }}
+                    >
+                      {"label" in project ? project.label : project.type}
+                    </Typography>
+                  ) : (
+                    <Button
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      endIcon={<OpenInNewIcon fontSize="small" />}
+                      sx={{
+                        px: 0,
+                        color: "#a78bfa",
+                        fontWeight: 700,
+                        textTransform: "none",
+                        "&:hover": {
+                          background: "transparent",
+                          color: "#c4b5fd",
+                        },
+                      }}
+                    >
+                      View Project
+                    </Button>
+                  )}
                 </Box>
 
                 {/* Bottom gradient line */}
