@@ -158,7 +158,7 @@ export default function BlogClient() {
               display: "grid",
               gridTemplateColumns: {
                 xs: "1fr",
-                md: "1.1fr 1fr",
+                lg: "1.1fr 1fr",
               },
               overflow: "hidden",
               borderRadius: 4,
@@ -171,8 +171,9 @@ export default function BlogClient() {
               sx={{
                 position: "relative",
                 width: "100%",
-                height: { xs: 240, md: "100%" },
-                minHeight: { md: 370 },
+                // Match the 16:9 cover art so nothing is cropped.
+                aspectRatio: "16 / 9",
+                alignSelf: "center",
               }}
             >
               <Image
@@ -180,7 +181,7 @@ export default function BlogClient() {
                 alt={featuredBlog.title}
                 fill
                 priority
-                sizes="(max-width: 900px) 100vw, 600px"
+                sizes="(max-width: 1200px) 100vw, 660px"
                 style={{ objectFit: "cover" }}
               />
             </Box>
