@@ -399,6 +399,7 @@ export default function ServicesClient() {
 
                     <Typography
                       variant="h6"
+                      component="h2"
                       sx={{
                         fontWeight: 700,
                         color: "#fff",
