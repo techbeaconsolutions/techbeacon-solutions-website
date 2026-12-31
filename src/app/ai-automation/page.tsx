@@ -18,6 +18,8 @@ export const metadata: Metadata = {
     "AI automation services",
     "WhatsApp Business automation",
     "WhatsApp chatbot development",
+    "WhatsApp chatbot Pune",
+    "WhatsApp automation Pune",
     "AI chatbot development",
     "business process automation",
     "automated lead generation",

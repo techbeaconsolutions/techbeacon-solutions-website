@@ -5,6 +5,11 @@ export const faqs = [
       "It uses approved business messaging capabilities and workflows to handle supported tasks such as customer notifications, enquiry collection, reminders, and routing conversations to a team.",
   },
   {
+    question: "Can you build a WhatsApp chatbot for my business in Pune?",
+    answer:
+      "Yes. We design WhatsApp chatbot workflows for Pune businesses, such as answering common questions, collecting enquiry details, sending reminders and handing the chat to your team when needed. The setup depends on your requirements and WhatsApp Business eligibility.",
+  },
+  {
     question: "Can an AI chatbot answer customer questions automatically?",
     answer:
       "Yes. An appropriately configured AI assistant can answer questions using your supplied business information. Important actions and uncertain or sensitive requests can be routed to a human.",
