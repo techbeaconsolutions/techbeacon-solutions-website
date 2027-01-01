@@ -44,7 +44,7 @@ export default function Footer() {
     },
     {
       label: "LinkedIn",
-      href: "https://www.linkedin.com/in/techbeacon-solutions/",
+      href: "https://www.linkedin.com/company/techbeacon-solutions",
       icon: <LinkedInIcon />,
     },
     {
