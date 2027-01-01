@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Poppins, DM_Sans } from "next/font/google";
 import Analytics from "./components/common/Analytics";
 import "./globals.css";
@@ -22,6 +22,10 @@ const dmSans = DM_Sans({
   weight: ["400", "500", "600"],
   variable: "--font-dmsans",
 });
+
+export const viewport: Viewport = {
+  themeColor: "#0b1120",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://techbeaconsolutions.com"),
@@ -69,9 +73,12 @@ export const metadata: Metadata = {
   },
 
   icons: {
-    icon: "/favicon.png",
-    shortcut: "/favicon.png",
-    apple: "/favicon.png",
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/favicon.png", sizes: "512x512", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
 
   openGraph: {
