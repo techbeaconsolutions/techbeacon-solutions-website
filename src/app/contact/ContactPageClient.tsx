@@ -124,6 +124,9 @@ export default function ContactPage({
     message: "",
   });
 
+  const [errors, setErrors] = useState<Record<string, string>>({});
+  // Honeypot: real visitors never see or fill this field; bots often do.
+  const [trap, setTrap] = useState("");
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState<{
     type: "success" | "error";
@@ -141,11 +144,60 @@ export default function ContactPage({
       ...previous,
       [name]: value,
     }));
+    setErrors((previous) => {
+      if (!previous[name]) return previous;
+      const next = { ...previous };
+      delete next[name];
+      return next;
+    });
+  };
+
+  const validate = () => {
+    const found: Record<string, string> = {};
+    if (formData.name.trim().length < 2) {
+      found.name = "Please enter your name.";
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(formData.email.trim())) {
+      found.email = "Please enter a valid email address.";
+    }
+    if (
+      formData.phone.trim() &&
+      !/^[+()\-\s\d]{7,20}$/.test(formData.phone.trim())
+    ) {
+      found.phone = "Please enter a valid phone number.";
+    }
+    if (!formData.service) {
+      found.service = "Please choose a service.";
+    }
+    if (formData.message.trim().length < 10) {
+      found.message = "Please tell us a little more about your project.";
+    }
+    return found;
   };
 
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setStatus(null);
+
+    // Bots fill the hidden field: pretend it worked, send nothing.
+    if (trap) {
+      setStatus({
+        type: "success",
+        message:
+          "Thank you for contacting TechBeacon Solutions! Your inquiry has been submitted successfully.",
+      });
+      return;
+    }
+
+    const found = validate();
+    setErrors(found);
+    const firstInvalid = Object.keys(found)[0];
+    if (firstInvalid) {
+      document
+        .querySelector<HTMLElement>(`[name="${firstInvalid}"]`)
+        ?.focus();
+      return;
+    }
 
     const serviceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
     const templateId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
@@ -197,6 +249,7 @@ export default function ContactPage({
         budget: "",
         message: "",
       });
+      setErrors({});
     } catch (error) {
       console.error("EmailJS submission failed:", error);
 
@@ -506,6 +559,22 @@ export default function ContactPage({
                 )}
 
                 <Box component="form" onSubmit={handleSubmit} noValidate>
+                  <input
+                    type="text"
+                    name="company_website"
+                    value={trap}
+                    onChange={(event) => setTrap(event.target.value)}
+                    tabIndex={-1}
+                    autoComplete="off"
+                    aria-hidden="true"
+                    style={{
+                      position: "absolute",
+                      left: "-9999px",
+                      width: 1,
+                      height: 1,
+                      opacity: 0,
+                    }}
+                  />
                   <Grid container spacing={2.2}>
                     <Grid item xs={12} sm={6}>
                       <TextField
@@ -515,6 +584,8 @@ export default function ContactPage({
                         name="name"
                         value={formData.name}
                         onChange={handleChange}
+                        error={Boolean(errors.name)}
+                        helperText={errors.name}
                         placeholder="Enter your full name"
                         autoComplete="name"
                         sx={inputStyles}
@@ -530,6 +601,8 @@ export default function ContactPage({
                         name="email"
                         value={formData.email}
                         onChange={handleChange}
+                        error={Boolean(errors.email)}
+                        helperText={errors.email}
                         placeholder="you@example.com"
                         autoComplete="email"
                         sx={inputStyles}
@@ -543,6 +616,8 @@ export default function ContactPage({
                         name="phone"
                         value={formData.phone}
                         onChange={handleChange}
+                        error={Boolean(errors.phone)}
+                        helperText={errors.phone}
                         placeholder="Your contact number"
                         autoComplete="tel"
                         inputProps={{ maxLength: 20 }}
@@ -559,6 +634,8 @@ export default function ContactPage({
                         name="service"
                         value={formData.service}
                         onChange={handleChange}
+                        error={Boolean(errors.service)}
+                        helperText={errors.service}
                         sx={inputStyles}
                       >
                         {services.map((service) => (
@@ -599,7 +676,11 @@ export default function ContactPage({
                         onChange={handleChange}
                         placeholder="Tell us about your business, the solution you need, and the goals you want to achieve."
                         inputProps={{ maxLength: 3000 }}
-                        helperText={`${formData.message.length}/3000 characters`}
+                        error={Boolean(errors.message)}
+                        helperText={
+                          errors.message ??
+                          `${formData.message.length}/3000 characters`
+                        }
                         sx={inputStyles}
                       />
                     </Grid>
