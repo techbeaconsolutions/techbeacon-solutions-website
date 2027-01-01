@@ -43,3 +43,7 @@ id_rsa_*
 *.key
 
 .next/
+
+# local build cache and generated agent file
+tsconfig.tsbuildinfo
+AGENTS.md
