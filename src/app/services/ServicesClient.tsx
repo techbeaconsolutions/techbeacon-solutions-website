@@ -48,7 +48,7 @@ export default function ServicesClient() {
     {
       title: "SEO & Content",
       description:
-        "Technical SEO, local SEO, keyword research, and content optimisation to help customers find your business on Google.",
+        "Technical SEO, local SEO, keyword research, and content optimization to help customers find your business on Google.",
       icon: <SearchIcon />,
       tag: "SEO & Content",
       href: "/seo-services",

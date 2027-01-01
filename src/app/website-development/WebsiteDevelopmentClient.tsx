@@ -66,7 +66,7 @@ const services = [
   {
     icon: <ShoppingCartRoundedIcon />,
     title: "E-commerce Websites",
-    text: "Online stores tailored to your products and business workflow, with product catalogues, shopping experiences and essential integrations.",
+    text: "Online stores tailored to your products and business workflow, with product catalogs, shopping experiences and essential integrations.",
   },
   {
     icon: <CodeRoundedIcon />,

@@ -25,7 +25,7 @@ export const faqs = [
   },
   {
     question: "Do you develop e-commerce websites?",
-    answer: "Yes. We can develop online stores based on your product catalogue, shopping requirements, payment integrations and business workflow. The exact features are finalized according to your project scope.",
+    answer: "Yes. We can develop online stores based on your product catalog, shopping requirements, payment integrations and business workflow. The exact features are finalized according to your project scope.",
   },
   {
     question: "Do you provide website hosting and maintenance?",

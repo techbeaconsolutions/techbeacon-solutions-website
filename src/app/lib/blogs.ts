@@ -158,7 +158,7 @@ export const blogs: BlogPost[] = [
           "Number of pages and amount of content, including who writes the text and prepares the images.",
           "Features such as online payments, booking forms, a blog, multiple languages or a customer login.",
           "Integrations with WhatsApp, a CRM, email tools or payment gateways.",
-          "SEO setup, speed optimisation and mobile-first layout, which are sometimes left out of low quotes.",
+          "SEO setup, speed optimization and mobile-first layout, which are sometimes left out of low quotes.",
           "Timeline: urgent projects usually cost more.",
         ],
       },
@@ -547,7 +547,7 @@ export const blogs: BlogPost[] = [
     slug: "google-business-profile-setup-pune",
     title: "Google Business Profile Setup Guide for Pune Businesses",
     description:
-      "How to create, verify and optimise a Google Business Profile for a Pune business, including service-area profiles and common mistakes.",
+      "How to create, verify and optimize a Google Business Profile for a Pune business, including service-area profiles and common mistakes.",
     category: "SEO",
     author: "TechBeacon Solutions",
     publishedAt: "2026-12-30",

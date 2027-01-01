@@ -121,7 +121,7 @@ const process = [
     number: "05",
     title: "Test",
     description:
-      "We check key workflows, responsive behaviour, error states, and agreed requirements.",
+      "We check key workflows, responsive behavior, error states, and agreed requirements.",
   },
   {
     number: "06",
@@ -812,7 +812,7 @@ export default function SoftwareDevelopmentPage() {
           <SectionHeading
             eyebrow="WHY TECHBEACON"
             title="A software development partner focused on your business goals."
-            description="Work with a Pune-focused development team that prioritises clear communication, useful functionality, and a process shaped around your business requirements."
+            description="Work with a Pune-focused development team that prioritizes clear communication, useful functionality, and a process shaped around your business requirements."
           />
 
           <Grid container spacing={2.5}>
