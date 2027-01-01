@@ -5,6 +5,7 @@ import "./globals.css";
 import Header from "./components/layou/Header";
 import Footer from "./components/layou/Footer";
 import ScrollToTop from "./components/layou/ScrollToTop";
+import SkipLink from "./components/layou/SkipLink";
 import FloatingAuditCTA from "./components/layou/FloatingAuditCTA";
 import LeadTracker from "./components/layou/LeadTracker";
 import RevealObserver from "./components/layou/RevealObserver";
@@ -151,6 +152,7 @@ return (
           }}
         />
 
+        <SkipLink />
         <Header />
 
         {children}
